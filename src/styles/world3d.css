@@ -62,7 +62,7 @@ html.mob-hover body { cursor: pointer; }
   line-height: 1.35;
   animation: bubble-pop 3.2s ease both;
 }
-.mob-bubble b { color: #ffd45a; font-size: 0.6rem; line-height: 1.5; }
+.mob-bubble b { color: #ffd45a; font-size: 0.68rem; line-height: 1.5; }
 .mob-bubble.hostile b { color: #ff8a4a; }
 @keyframes bubble-pop {
   0% { opacity: 0; transform: translate(-50%, -80%) scale(0.85); }
@@ -97,7 +97,7 @@ html.mob-hover body { cursor: pointer; }
 .palette-list { max-height: min(22rem, 52vh); margin: 0; padding: 0.35rem; overflow-y: auto; list-style: none; }
 .palette-list li { display: flex; gap: 0.75rem; align-items: baseline; padding: 0.55rem 0.65rem; cursor: pointer; font-size: 0.92rem; }
 .palette-list li.is-on { background: color-mix(in srgb, var(--amber) 22%, transparent); outline: 2px solid var(--amber); outline-offset: -2px; }
-.palette-group { flex: none; min-width: 5.2rem; font-size: 0.55rem; color: var(--amber); }
+.palette-group { flex: none; min-width: 5.2rem; font-size: 0.63rem; color: var(--amber); }
 .palette-empty { color: var(--muted); cursor: default !important; }
 .palette-foot { margin: 0; padding: 0.5rem 0.9rem; font-size: 0.78rem; color: var(--muted); border-top: 2px solid var(--edge); }
 .chest-note { min-height: 1.4em; margin-top: 0.6rem; font-size: 0.85rem; color: var(--muted); text-align: center; }
@@ -147,7 +147,7 @@ html[data-explore='on'] #root > *:not(.world-canvas):not(.explore-hud):not(.fall
   top: max(0.75rem, env(safe-area-inset-top));
   right: 0.75rem;
   padding: 0.6rem 0.9rem;
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   /* fixed light-on-dark colours: the day theme's --text is dark and made this unreadable */
   color: #fff;
   text-shadow: 2px 2px 0 #000;
@@ -178,7 +178,7 @@ html[data-explore='on'] #root > *:not(.world-canvas):not(.explore-hud):not(.fall
   translate: -50% 0;
   max-width: 92vw;
   padding: 0.55rem 0.9rem;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   line-height: 1.6;
   text-align: center;
   color: #fff;
@@ -213,7 +213,7 @@ html[data-explore='on'] #root > *:not(.world-canvas):not(.explore-hud):not(.fall
   cursor: pointer;
   image-rendering: pixelated;
 }
-.hotbar-slot span { position: absolute; left: 3px; top: 1px; font-size: 0.6rem; color: #fff; text-shadow: 1px 1px 0 #000; }
+.hotbar-slot span { position: absolute; left: 3px; top: 1px; font-size: 0.68rem; color: #fff; text-shadow: 1px 1px 0 #000; }
 .hotbar-slot.is-on { border-color: #fff; outline: 3px solid #1a1a1a; z-index: 1; }
 .slot-planks { background: repeating-linear-gradient(0deg, #b8945a 0 7px, #9c7a45 7px 9px); }
 .slot-cobble { background: radial-gradient(circle at 30% 30%, #9a9a9a 0 22%, transparent 24%), radial-gradient(circle at 70% 65%, #777 0 26%, transparent 28%), #858585; }
@@ -241,7 +241,7 @@ html[data-explore='on'] #root > *:not(.world-canvas):not(.explore-hud):not(.fall
   right: 1.2rem;
   width: 5rem;
   height: 3.2rem;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   color: #fff;
   background: rgba(10, 6, 14, 0.7);
   border: 3px solid rgba(255, 255, 255, 0.4);

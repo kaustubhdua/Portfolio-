@@ -59,7 +59,7 @@
 }
 
 .fact dt {
-  font-size: 0.6rem;
+  font-size: 0.68rem;
   line-height: 1.5;
   color: var(--dim);
 }
@@ -145,7 +145,7 @@
   position: absolute;
   top: 0.45rem;
   right: 0.55rem;
-  font-size: 0.6rem;
+  font-size: 0.68rem;
   color: var(--dim);
 }
 
@@ -195,7 +195,7 @@
 }
 
 .info-group {
-  font-size: 0.58rem;
+  font-size: 0.66rem;
   line-height: 1.5;
   color: var(--dim);
 }
@@ -225,7 +225,7 @@
   border-top: 1px solid var(--basalt-2);
 }
 .info-evidence-title {
-  font-size: 0.62rem !important;
+  font-size: 0.7rem !important;
   line-height: 1.5;
   color: var(--amber) !important;
 }
@@ -242,7 +242,7 @@
   max-width: 100%;
   padding: 0.4rem 0.65rem;
   overflow-wrap: anywhere;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   line-height: 1.4;
   color: var(--gold);
   background: rgba(0, 0, 0, 0.28);
@@ -253,7 +253,7 @@
 .info-evidence a:hover { color: #fff; border-color: var(--amber); }
 .info-evidence a:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .info-evidence-note {
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   line-height: 1.6;
   color: var(--muted);
 }
@@ -270,7 +270,7 @@
 
 .slot-group-title {
   margin-bottom: 0.9rem;
-  font-size: 0.68rem !important;
+  font-size: 0.76rem !important;
 }
 
 .slots {
@@ -315,7 +315,7 @@
 }
 
 .slot-name {
-  font-size: 0.68rem;
+  font-size: 0.76rem;
   line-height: 1.2;
   text-align: center;
   overflow-wrap: break-word;
@@ -347,7 +347,7 @@
 .filter {
   min-height: 44px;
   padding: 0.6rem 1rem;
-  font-size: 0.6rem;
+  font-size: 0.68rem;
   line-height: 1.3;
   color: var(--muted);
   background: var(--charcoal);
@@ -417,7 +417,7 @@
   left: 0.6rem;
   top: 0.6rem;
   padding: 0.35rem 0.55rem;
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1;
   color: var(--text);
   background: rgba(11, 6, 16, 0.85);
@@ -433,7 +433,7 @@
 }
 
 .card-kind {
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1.5;
   color: var(--dim);
 }
@@ -472,7 +472,7 @@
   display: block;
   margin-bottom: 0.2rem;
   color: var(--gold);
-  font-size: 0.58rem;
+  font-size: 0.66rem;
   letter-spacing: 0.1em;
 }
 
@@ -589,7 +589,7 @@
 }
 
 .adv-cat {
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1.5;
   color: var(--amber);
 }
@@ -628,7 +628,7 @@
 }
 
 .region-biome {
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1.5;
   color: var(--accent, var(--crimson));
 }
@@ -731,7 +731,7 @@
     min-height: 44px;
     padding: 0 0.9rem;
     margin-top: 0.3rem;
-    font-size: 0.6rem;
+    font-size: 0.68rem;
     color: var(--gold);
     background: transparent;
     border: 2px solid var(--edge);
@@ -780,7 +780,7 @@
   left: 0.6rem;
   bottom: 0.6rem;
   padding: 0.35rem 0.55rem;
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1;
   color: var(--text);
   background: rgba(11, 6, 16, 0.85);
@@ -797,7 +797,7 @@
   right: 0.6rem;
   top: 0.6rem;
   padding: 0.35rem 0.55rem;
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   line-height: 1;
   color: #1b1128;
   background: var(--gold);
@@ -827,7 +827,7 @@
 .roles li { padding-left: 0.9rem; border-left: 3px solid var(--gold, #ffb347); }
 .open-source-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
 .open-source-heading h3 { margin-bottom: 0.35rem; }
-.open-source-count { flex: 0 0 auto; padding: 0.35rem 0.5rem; border: 1px solid var(--line); border-radius: 4px; color: var(--gold, #ffb347); font-size: 0.65rem; letter-spacing: 0.08em; }
+.open-source-count { flex: 0 0 auto; padding: 0.35rem 0.5rem; border: 1px solid var(--line); border-radius: 4px; color: var(--gold, #ffb347); font-size: 0.73rem; letter-spacing: 0.08em; }
 .open-source-panel > .btn { margin-top: 1.1rem; }
 .open-source-panel ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
 .open-source-panel li { min-width: 0; padding-left: 0.9rem; border-left: 3px solid var(--gold, #ffb347); }
@@ -849,7 +849,7 @@
 /* Phones: a tidy two-column grid of contact buttons, the two quickest ones full width. */
 @media (max-width: 520px) {
   .chest-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 0.6rem; }
-  .chest-actions .btn { min-width: 0; padding-inline: 0.5rem; font-size: 0.62rem; }
+  .chest-actions .btn { min-width: 0; padding-inline: 0.5rem; font-size: 0.7rem; }
   .chest-actions .btn-primary,
   .chest-actions .btn-whatsapp { grid-column: 1 / -1; }
 }
@@ -872,13 +872,13 @@
   margin: 1rem 0 0;
   padding: 0.35rem 0.7rem;
   width: fit-content;
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.06em;
   color: #ffd27a;
   border: 2px dashed currentColor;
   opacity: 0.9;
 }
-.demo-soon { margin: 0 0 0 auto; align-self: center; font-size: 0.58rem; }
+.demo-soon { margin: 0 0 0 auto; align-self: center; font-size: 0.66rem; }
 .open-source-panel .btn + .btn { margin-left: 0.6rem; }
 [data-theme='overworld'] .roles-soon, [data-theme='overworld'] .demo-soon { color: #5a3a00; }
 
@@ -900,7 +900,7 @@
 .resume-notice-kicker {
   margin: 0 0 0.65rem;
   color: var(--amber);
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -932,7 +932,7 @@
 .rail::before { content: ''; position: absolute; left: 0.62rem; top: 0.4rem; bottom: 0.4rem; width: 4px; background: repeating-linear-gradient(to bottom, var(--edge) 0 10px, transparent 10px 16px); }
 .rail-stop { position: relative; min-width: 0; }
 .rail-block { position: absolute; left: -2rem; top: 0.1rem; width: 1.3rem; height: 1.3rem; background: var(--basalt-2); border: 3px solid var(--edge); box-shadow: inset 3px 3px 0 rgba(255, 255, 255, 0.18), inset -3px -3px 0 rgba(0, 0, 0, 0.35); }
-.rail-when { font-size: 0.66rem; letter-spacing: 0.05em; color: var(--gold); }
+.rail-when { font-size: 0.74rem; letter-spacing: 0.05em; color: var(--gold); }
 .rail-state { color: var(--muted); }
 .rail-title { margin: 0.2rem 0 0.15rem; font-weight: 600; color: var(--text); }
 .rail-stop.is-done .rail-block { background: #3fae52; border-color: #1f5f2b; }

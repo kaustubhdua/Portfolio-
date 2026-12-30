@@ -335,6 +335,7 @@ projects.push(
     tagline: 'Bin sensor data turned into collection routes',
     contribution: "Engineering prototype on synthetic data. The case study describes the repository's pipeline; the commit history shows individual contributions.",
     evidence: [
+      { label: 'Live Streamlit demo (synthetic data, sleeps when idle)', url: 'https://smartwasteproject-glmvz89ttkxfktcssfdfuc.streamlit.app/' },
       { label: 'Project README and current release boundary', url: 'https://github.com/kaustubhdua/smart_waste_project/blob/main/README.md' },
       { label: 'Release checklist', url: 'https://github.com/kaustubhdua/smart_waste_project/blob/main/docs/RELEASE_CHECKLIST.md' },
       { label: 'CI and browser QA', url: 'https://github.com/kaustubhdua/smart_waste_project/actions' },
@@ -347,7 +348,8 @@ projects.push(
       'Decides which bins to empty first, plans routes that fit each truck’s capacity, and follows every job through to the driver’s confirmation.',
     stack: ['Python', 'FastAPI', 'Uvicorn', 'SQLAlchemy', 'Psycopg 3', 'Pydantic Settings', 'HTTPX', 'python-multipart', 'PostgreSQL', 'PostGIS', 'Alembic', 'OR-Tools', 'OSRM', 'pandas', 'NumPy', 'scikit-learn', 'Random Forest', 'joblib', 'Streamlit', 'Folium', 'Streamlit-Folium', 'Vanilla HTML/CSS/JavaScript', 'Docker Compose', 'pytest', 'Playwright', 'GitHub Actions', 'CodeQL'],
     repo: 'https://github.com/kaustubhdua/smart_waste_project',
-    demoNote: 'No verified public demo',
+    live: 'https://smartwasteproject-glmvz89ttkxfktcssfdfuc.streamlit.app/',
+    liveLabel: 'Streamlit demo',
     problem:
       'Collection trucks waste distance on bins that are not full yet. This prototype shows how predicted fill levels and a priority score can drive a capacity-aware routing plan.',
     features: [
