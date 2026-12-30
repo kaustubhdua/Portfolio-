@@ -42,9 +42,13 @@ export default function ProjectDialog({ project, onClose }) {
           {project.workflow && <p className="case-workflow"><strong className="pixel">WORKFLOW</strong> {project.workflow}</p>}
 
           <div className="dialog-actions">
-            <a className="btn btn-primary btn-sm pixel" href={project.repo} target="_blank" rel="noopener noreferrer">
-              <FaGithub aria-hidden="true" /> Source code<span className="sr-only"> (opens in a new tab)</span>
-            </a>
+            {project.repo ? (
+              <a className="btn btn-primary btn-sm pixel" href={project.repo} target="_blank" rel="noopener noreferrer">
+                <FaGithub aria-hidden="true" /> Source code<span className="sr-only"> (opens in a new tab)</span>
+              </a>
+            ) : (
+              <span className="demo-soon pixel">{project.repoNote ?? 'Source is private'}</span>
+            )}
             {project.live && (
               <a className="btn btn-secondary btn-sm pixel" href={project.live} target="_blank" rel="noopener noreferrer">
                 <FaArrowUpRightFromSquare aria-hidden="true" /> {project.liveLabel ?? 'Project preview'}<span className="sr-only"> (opens in a new tab)</span>

@@ -77,10 +77,9 @@ export const splashes = [
   'Built at JIIT Noida!',
 ];
 
-/** Loading-screen tips draw only from the six selected case studies and this portfolio. */
+/** Loading-screen tips draw only from the five selected case studies and this portfolio. */
 export const tips = [
-  'JIIT Toppers lets the database itself refuse another student’s records.',
-  'JIIT Youth Club 128 pairs rich interactions with accessible navigation.',
+  'GenomeGuard remembers past answers, so patience gains an attacker nothing.',
   'RideForge expires driver offers after 45 seconds.',
   'BharatSim replays failures to find the smallest way to cause them.',
   'SATARK Sentinel checks links, messages and files inside your browser.',

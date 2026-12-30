@@ -4,27 +4,17 @@ Last reviewed: 30 December 2026
 
 This index translates the public repository documentation into recruiter-facing project stories. It deliberately separates implemented behavior from prototypes, synthetic evaluation, external integrations and production claims. The linked repository README and release documents remain the source of truth; re-check them before quoting any metric or deployment status.
 
-## The six featured case studies
+## The five featured case studies
 
-The featured set covers six different engineering problems: a live student product, a transactional booking backend, an Android testing platform, a security investigation tool, an official campus website and a local-first voice assistant. The profile repository features the same six.
+The featured set covers five different engineering problems: a transactional booking backend, an Android testing platform, a security investigation tool, a privacy layer for genomic data and a local-first voice assistant. The profile repository features the same five.
 
-### JIIT Toppers — one place for a JIIT student's day
-**Core story:** a live product where privacy between students is enforced by the database, not only by application code.
+### 1. GenomeGuard — cumulative disclosure control for genomic data
+**Core story:** individually safe answers can combine to identify one person; this system remembers past answers and refuses the one that would.
 
-- **Problem:** classes, attendance, exams, notes and campus updates are spread across a portal, PDFs and chat groups.
-- **Engineering:** Next.js 16, React 19, TypeScript, Prisma/PostgreSQL, Row Level Security through a restricted role, Neon Auth, Zod, idempotent writes, browser add-on, Android app and an optional on-device model.
-- **Evidence:** [README](https://github.com/Jiit-toppers/web/blob/main/README.md) · [security posture](https://github.com/Jiit-toppers/web/blob/main/docs/security-posture.md) · [per-student access](https://github.com/Jiit-toppers/web/blob/main/lib/db/as-student.ts) · [end-to-end tests](https://github.com/Jiit-toppers/web/tree/main/e2e)
-- **Status boundary:** independent student project, not an official JIIT service. No user numbers are published. Three other students contributed; the source is readable but proprietary.
-- **Best recruiter angle:** full-stack ownership of a live product, database access control and release operations.
-
-### 1. JIIT Youth Club 128 — official campus platform
-**Core story:** a real stakeholder-facing platform with public information architecture, rich interaction and performance/accessibility constraints.
-
-- **Problem:** students need a dependable official surface for 23+ societies, campus events, leadership, announcements and media.
-- **Engineering:** React 19, Vite, React Router, Supabase Cloud, PostgreSQL/RLS, Edge Functions, WebGL/OGL interactions, GSAP/Motion, Sharp image derivatives, route-shell pre-rendering and PWA caching.
-- **Evidence:** [repository README](https://github.com/kaustubhdua/JYC-Website2/blob/main/README.md) · [changelog](https://github.com/kaustubhdua/JYC-Website2/blob/main/CHANGELOG.md)
-- **Status boundary:** official internal campus platform. Repository is closed to outside contributions. The README credits Aanya Goel and Kaustubh Dua; resume bullets must be limited to the modules and changes attributable to your own commits. Do not imply sole ownership.
-- **Best recruiter angle:** shipping and maintaining a stakeholder-facing React platform; media optimization, interaction engineering, route performance and accessibility.
+- **Engineering:** Python/Starlette, a durable linear-measurement ledger assessed per organisation, relative-aware exposure estimates, attack simulator, expiring research permissions, PostgreSQL Row Level Security and a hash-chained audit log.
+- **Evidence:** [README](https://github.com/kaustubhdua/GenomeGuard/blob/main/README.md) · [design](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-disclosure.md) · [evaluation](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-eval.md) · [threat model](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/threat-model.md)
+- **Status boundary:** research prototype. On 600 synthetic donors the ledger prevented every tested patient-differencing attack, while a 15-minute monitor prevented none once queries were 20 minutes apart. Attackers were scripted and benign traffic was assumed. Not for clinical use or real patient data.
+- **Best recruiter angle:** privacy engineering, adversarial evaluation and honest reporting of negative results.
 
 ### 2. RideForge — transactional bike-taxi booking and dispatch
 **Core story:** a multi-role backend whose booking and driver-offer state lives in database transactions.
@@ -62,24 +52,48 @@ The featured set covers six different engineering problems: a live student produ
 - **Status boundary:** multi-contributor MVP. The 120-case synthetic intent suite is not real-world speech accuracy. Persistent memory, provider-backed voice latency/accuracy and durable human case workflows remain gates. Attribute personal work from commit history.
 - **Best recruiter angle:** applied AI architecture, deterministic orchestration, local inference, speech integration, API design and privacy/consent.
 
+## More builds
+
+- **Smart Waste:** telemetry, prioritisation, capacity-aware routes and dispatch. Engineering prototype on synthetic data; no municipal pilot or measured savings. [Repository](https://github.com/kaustubhdua/smart_waste_project)
+- **PatchPilot:** explainable triage of pull-request diffs without running submitted code. Early MVP; precision and recall are not established. [Repository](https://github.com/kaustubhdua/PatchPilot)
+- **NIRDHOOM:** field-first crop-residue coordination. Multi-contributor prototype with seeded records, not field-pilot results. The source is private.
+- **Infracis:** sourced location research that shows its unknowns. MVP, not verified as production-ready; not a valuation or safety guarantee. [Repository](https://github.com/kaustubhdua/infracis)
+- **Akash Chalak:** air-quality and formaldehyde hotspot maps from station, fire and wind data. Prototype; values between stations are estimates. [Repository](https://github.com/kaustubhdua/Akash-Chalak)
+- **Adapt AI:** recommends a local AI model that fits the computer. Four-person team project; my main contribution is the experimental coding platform. [Repository](https://github.com/kaustubhdua/adapt-ai)
+
+## Founder work
+
+### JIIT Toppers — one place for a JIIT student's day
+**Core story:** a live product where privacy between students is enforced by the database, not only by application code.
+
+- **Problem:** classes, attendance, exams, notes and campus updates are spread across a portal, PDFs and chat groups.
+- **Engineering:** Next.js 16, React 19, TypeScript, Prisma/PostgreSQL, Row Level Security through a restricted role, Neon Auth, Zod, idempotent writes, browser add-on, Android app and an optional on-device model.
+- **Evidence:** [README](https://github.com/Jiit-toppers/web/blob/main/README.md) · [security posture](https://github.com/Jiit-toppers/web/blob/main/docs/security-posture.md) · [per-student access](https://github.com/Jiit-toppers/web/blob/main/lib/db/as-student.ts) · [end-to-end tests](https://github.com/Jiit-toppers/web/tree/main/e2e)
+- **Status boundary:** independent student project, not an official JIIT service. No user numbers are published. Three other students contributed; the source is readable but proprietary.
+- **Best recruiter angle:** full-stack ownership of a live product, database access control and release operations.
+
+### AtithiWorks — technology for food businesses
+
+In development, with early prototypes on sample businesses and sample data. No clients are claimed, and the source is private.
+
 ## Resume-ready project phrasing
 
 Use these as starting points, not as claims to copy blindly. For team projects, keep only the verbs and modules supported by your own merged commits/PRs. Add measured outcomes only after you have reproducible measurements.
 
-- **JIIT Youth Club 128:** Contributed to the React 19/Vite campus platform for societies, events and student governance, working across interactive UI, optimized media delivery and accessibility/performance improvements. Replace the broad scope with the exact modules you personally shipped.
 - **JIIT Toppers:** Own and lead a live Next.js/PostgreSQL student platform, adding database-enforced isolation between students, idempotent writes, a browser add-on and end-to-end privacy tests.
 - **RideForge:** Built a ride-booking backend on Supabase and PostgreSQL with transactional booking and durable, expiring driver offers; migrated it from an earlier C++17 service and tested accept/decline races at the database level.
+- **GenomeGuard:** Designed and built cumulative disclosure control for genomic queries in Python and PostgreSQL, and measured it against scripted differencing and collusion attacks on a 600-donor synthetic cohort.
 - **BharatSim:** Engineered a FastAPI-based Android test-orchestration workflow with APK integrity checks, concurrency-safe single-slot worker leases and ADB/Appium fixture execution; correlated logcat and worker evidence while keeping production APK execution fail-closed pending isolated infrastructure.
 - **SATARK Sentinel:** Developed a browser-based scam and file checker with explainable signals, safe parsing of malicious model files, SHA-256 evidence cases, a signed Linux sensor and an offline Android scanner.
 - **Saathi:** Co-developed a local-first Hindi/Hinglish assistant using deterministic intent routing, source-stamped tools and local speech/OCR components; maintained explicit consent and provider-readiness boundaries.
 
 ## Complete technology inventory
 
-The six featured case studies above show their full direct stack in the portfolio UI. The profile README features the same six. See the [source-backed technology audit](PROJECT_TECHNOLOGY_AUDIT.md). That ledger separates runtime dependencies, build/test tooling, optional integrations and external providers; it also covers JIIT Youth Club and the Portfolio application itself.
+The five featured case studies above show their full direct stack in the portfolio UI. The profile README features the same five. See the [source-backed technology audit](PROJECT_TECHNOLOGY_AUDIT.md). That ledger separates runtime dependencies, build/test tooling, optional integrations and external providers; it also covers JIIT Youth Club and the Portfolio application itself.
 
 ## Display guidance
 
-1. Lead with the six projects above; they demonstrate different engineering problems rather than six variants of the same app.
+1. Lead with the five projects above; they demonstrate different engineering problems rather than five variants of the same app.
 2. Use one shared stack taxonomy everywhere: **Languages**, **Frontend**, **Backend**, **Data & Systems**, and **Tools**. The project cards show three primary technologies; the full case study shows every evidenced technology grouped under these same labels.
 3. Keep the fifteen-item Technical Skills inventory curated. Project-only libraries and infrastructure belong in their case study, not in the recurring-core list.
 4. Each case-study preview should expose one differentiator and one maturity label before opening the full dialog.

@@ -52,7 +52,22 @@ export default function Profile() {
             ))}
             <blockquote className="motto pixel">{profile.motto}</blockquote>
           </Reveal>
-          <Reveal delay={110} className="panel roles">
+          <Reveal delay={95} className="panel roles ventures">
+            <h3 className="pixel">Founder & Builder</h3>
+            <ul>
+              {profile.ventures.map((v) => (
+                <li key={v.org}>
+                  <p className="role-org pixel">{v.org}</p>
+                  <p className="role-title">{v.role}</p>
+                  <p className="role-note">{v.note}</p>
+                  {v.links.map((l) => (
+                    <a key={l.url} className="btn btn-quiet btn-sm pixel" href={l.url} target="_blank" rel="noopener noreferrer" aria-label={`${v.org}: ${l.label} (opens in a new tab)`}>{l.label}</a>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          <Reveal delay={110} className="panel roles campus-roles">
             <h3 className="pixel">Campus & Community Roles</h3>
             <ul>
               {profile.roles.map((r) => (

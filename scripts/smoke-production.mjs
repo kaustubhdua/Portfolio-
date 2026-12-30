@@ -5,7 +5,7 @@ const productionUrl = process.env.PROD_URL || 'https://kaustubhdua.vercel.app';
 const expectedSha = process.env.EXPECTED_SHA || '';
 if (expectedSha !== 'not-attested') assert.match(expectedSha, /^[a-f0-9]{40}$/i, 'Expected a full deployed commit SHA');
 
-const expectedProjects = ['JIIT Toppers', 'RideForge', 'BharatSim', 'SATARK Sentinel', 'JIIT Youth Club 128', 'Saathi'];
+const expectedProjects = ['RideForge', 'BharatSim', 'SATARK Sentinel', 'GenomeGuard', 'Saathi'];
 const pageErrors = [];
 const browser = await chromium.launch({ headless: true });
 
@@ -28,7 +28,7 @@ try {
   assert.equal(await page.locator('h1').count(), 1, 'Page exposes one primary heading');
 
   const cards = page.locator('#forge .card');
-  assert.equal(await cards.count(), expectedProjects.length, 'Exactly six curated project cards render');
+  assert.equal(await cards.count(), expectedProjects.length, 'Exactly five curated project cards render');
   const titles = (await page.locator('#forge .card-title').allTextContents()).map((title) => title.trim());
   for (const name of expectedProjects) {
     assert.ok(titles.includes(name), `Expected project card: ${name}`);

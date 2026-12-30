@@ -1,6 +1,6 @@
 # Project technology audit
 
-> Scope: the six selected projects shown on the GitHub profile and the portfolio, plus the portfolio application itself. This is a source-backed inventory, not a list of technologies inferred from project titles.
+> Scope: the five selected projects, the six listed under More builds and founder work, shown on the GitHub profile and the portfolio, plus the portfolio application itself. This is a source-backed inventory, not a list of technologies inferred from project titles.
 
 ## How to read this inventory
 
@@ -12,19 +12,7 @@
 
 ## Featured projects
 
-### 1. JIIT Toppers — [repository](https://github.com/Jiit-toppers/web)
-
-**Core/runtime:** Next.js 16, React 19, TypeScript, Prisma 6, PostgreSQL (Neon) with Row Level Security, Neon Auth, Zod 4, Three.js, Motion, PDF.js, lucide-react and WebLLM for an optional on-device model.
-
-**Companion apps:** a Chromium/Firefox browser add-on in plain JavaScript, and an Android app that opens the live site full screen (Trusted Web Activity).
-
-**Build/quality:** Node.js built-in test runner, Playwright, ESLint, TypeScript, Prisma schema validation, and GitHub Actions for CI, deploy checks and backup verification.
-
-**Boundary:** independent student project, not an official JIIT service. The source is public to read under a proprietary licence.
-
-**Evidence:** [README](https://github.com/Jiit-toppers/web/blob/main/README.md), [package.json](https://github.com/Jiit-toppers/web/blob/main/package.json), [schema](https://github.com/Jiit-toppers/web/blob/main/prisma/schema.prisma), [security posture](https://github.com/Jiit-toppers/web/blob/main/docs/security-posture.md).
-
-### 2. RideForge — [repository](https://github.com/kaustubhdua/Smart_bike_taxi_platform)
+### 1. RideForge — [repository](https://github.com/kaustubhdua/Smart_bike_taxi_platform)
 
 **Core/runtime**
 - TypeScript Supabase Edge Function (`rideforge-api`) as the active HTTP API, with Supabase Auth.
@@ -40,7 +28,7 @@
 
 **Evidence:** [README architecture and verification](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/README.md), [Supabase backend design](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/docs/SUPABASE_BACKEND.md), [migrations](https://github.com/kaustubhdua/Smart_bike_taxi_platform/tree/main/supabase/migrations), [web package.json](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/web/package.json), [dispatch tests](https://github.com/kaustubhdua/Smart_bike_taxi_platform/tree/main/supabase/tests).
 
-### 3. BharatSim — [repository](https://github.com/kaustubhdua/Bharat-Sim)
+### 2. BharatSim — [repository](https://github.com/kaustubhdua/Bharat-Sim)
 
 **Core/runtime:** Python, FastAPI, Uvicorn, Pydantic, python-multipart, Psycopg and PyJWT; React 19, TypeScript, Vite 8, React Router and lucide-react; PostgreSQL persistence and optional Supabase Auth integration.
 
@@ -52,7 +40,7 @@
 
 **Evidence:** [README and release boundary](https://github.com/kaustubhdua/Bharat-Sim), [pyproject.toml](https://github.com/kaustubhdua/Bharat-Sim/blob/main/pyproject.toml), [frontend package.json](https://github.com/kaustubhdua/Bharat-Sim/blob/main/frontend/package.json), [worker guide](https://github.com/kaustubhdua/Bharat-Sim/blob/main/worker/README.md).
 
-### 4. SATARK Sentinel — [repository](https://github.com/kaustubhdua/Satark)
+### 3. SATARK Sentinel — [repository](https://github.com/kaustubhdua/Satark)
 
 **Core/runtime:** Next.js 15, React 19, TypeScript, Tailwind CSS 4, PDF.js, jsQR, Tesseract.js and pdfmake for in-browser analysis; Python with FastAPI, Uvicorn, Pydantic, SQLAlchemy, Alembic, Psycopg 3, Argon2 and cryptography for the optional hosted API; PostgreSQL or SQLite.
 
@@ -64,22 +52,19 @@
 
 **Evidence:** [README and boundaries](https://github.com/kaustubhdua/Satark/blob/main/README.md), [API requirements](https://github.com/kaustubhdua/Satark/blob/main/firstlight-api-requirements.txt), [web package.json](https://github.com/kaustubhdua/Satark/blob/main/web/package.json), [Android project](https://github.com/kaustubhdua/Satark/tree/main/android), [local-AI requirements](https://github.com/kaustubhdua/Satark/blob/main/requirements-local-ai.txt).
 
-### 5. JIIT Youth Club — [repository](https://github.com/kaustubhdua/JYC-Website2)
+### 4. GenomeGuard — [repository](https://github.com/kaustubhdua/GenomeGuard)
 
-**Core/runtime**
-- JavaScript (JSX), React 19/React DOM, React Router 7 and Vite 8.
-- Supabase JavaScript client for data and auth, with TypeScript Supabase Edge Functions; PostgreSQL with Row Level Security is the data platform.
-- OGL/WebGL for GPU-accelerated visual effects, GSAP and Motion for animation, @hugeicons/react plus @hugeicons/core-free-icons for interface iconography.
+**Core/runtime:** Python, Starlette, Uvicorn, NumPy, cryptography, PyJWT and Psycopg 3; SQLite locally and PostgreSQL with Row Level Security for durable deployments; a plain JavaScript interface.
 
-**Build/quality**
-- Sharp for responsive image derivatives and media optimisation.
-- Playwright for browser and visual-route QA; GitHub Actions for CI, CodeQL and quality workflows.
+**Optional research/development:** msprime for synthetic population genetics, pandas, scikit-learn and joblib for ML experiments, openpyxl for reference data.
 
-**Attribution:** the public README credits the site to Aanya Goel and Kaustubh Dua.
+**Build/quality:** pytest, Ruff, Playwright, CodeQL, dependency audit and GitHub Actions.
 
-**Evidence:** [README architecture and credits](https://github.com/kaustubhdua/JYC-Website2/blob/main/README.md), [package.json](https://github.com/kaustubhdua/JYC-Website2/blob/main/package.json), [CI workflows](https://github.com/kaustubhdua/JYC-Website2/tree/main/.github/workflows).
+**Boundary:** research prototype evaluated on synthetic donors. FHIR R4 exports and the Beacon v2-style endpoint are experiments, not full conformance. All rights reserved.
 
-### 6. Saathi — [repository](https://github.com/kaustubhdua/Saathi)
+**Evidence:** [README scope and limitations](https://github.com/kaustubhdua/GenomeGuard/blob/main/README.md), [pyproject.toml](https://github.com/kaustubhdua/GenomeGuard/blob/main/pyproject.toml), [comparative evaluation](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-eval.md), [migrations](https://github.com/kaustubhdua/GenomeGuard/tree/main/backend/migrations).
+
+### 5. Saathi — [repository](https://github.com/kaustubhdua/Saathi)
 
 **Core/runtime**
 - Python 3.11, FastAPI, Starlette, Uvicorn, Pydantic Settings, HTTPX, python-dotenv, python-multipart, WebSockets and Vosk.
@@ -96,6 +81,93 @@
 - ESLint, TypeScript, pytest, Docker and GitHub Actions.
 
 **Evidence:** [README and implementation boundaries](https://github.com/kaustubhdua/Saathi), [backend requirements](https://github.com/kaustubhdua/Saathi/blob/main/backend/requirements.txt), [frontend package.json](https://github.com/kaustubhdua/Saathi/blob/main/frontend/package.json), [local AI Compose file](https://github.com/kaustubhdua/Saathi/blob/main/docker-compose.local-ai.yml), [Dockerfile with OCR/audio tools](https://github.com/kaustubhdua/Saathi/blob/main/Dockerfile).
+
+## More builds
+
+### 6. Smart Waste — [repository](https://github.com/kaustubhdua/smart_waste_project)
+
+**Core/runtime**
+- Python, FastAPI, Uvicorn, SQLAlchemy, Psycopg 3, Pydantic Settings, HTTPX and python-multipart.
+- PostgreSQL/PostGIS, Alembic migrations and Google OR-Tools for capacity-constrained route optimisation; OSRM is the road-distance/geometry provider.
+- pandas, NumPy, scikit-learn, Random Forest and joblib for time-aware feature preparation and the optional fill-level forecast.
+- Streamlit, Folium and streamlit-folium for the standalone data/operations demo; HTTPX, python-multipart and Pydantic Settings support the API configuration/request layer.
+- The operator/driver web views are plain HTML/CSS/JavaScript with service-worker support, not a React application.
+- Docker Compose for local full-stack orchestration.
+
+**Build/quality**
+- pytest, Playwright browser tests, GitHub Actions and CodeQL.
+
+**Evidence:** [README architecture](https://github.com/kaustubhdua/smart_waste_project), [backend requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/backend/requirements.txt), [Streamlit requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/requirements.txt), [web source directory](https://github.com/kaustubhdua/smart_waste_project/tree/main/web), [CI](https://github.com/kaustubhdua/smart_waste_project/tree/main/.github/workflows).
+
+### 7. PatchPilot — [repository](https://github.com/kaustubhdua/PatchPilot)
+
+**Core/runtime**
+- Python 3.11+, FastAPI, Pydantic and Uvicorn.
+- A lightweight vanilla HTML/CSS/JavaScript workbench; no React framework or LLM dependency is required for the deterministic MVP.
+- Hatchling for Python package builds.
+
+**Build/quality**
+- HTTPX, pytest and Ruff; Docker for the container image; GitHub Actions for CI/security workflows; Node.js syntax validation for the browser workbench.
+
+**Evidence:** [README](https://github.com/kaustubhdua/PatchPilot), [pyproject.toml](https://github.com/kaustubhdua/PatchPilot/blob/main/pyproject.toml), [Dockerfile](https://github.com/kaustubhdua/PatchPilot/blob/main/Dockerfile), [CI workflow](https://github.com/kaustubhdua/PatchPilot/blob/main/.github/workflows/ci.yml).
+
+### 8. NIRDHOOM — source repository private
+
+**Core/runtime**
+- TypeScript, React 19/React DOM, Vite 8 and Tailwind CSS 4.
+- Supabase JS, PostgreSQL, PostGIS and Row Level Security for application data and access control.
+- Leaflet for field maps; Three.js for selected 3D workspaces; Motion, lucide-react, Hugeicons and canvas-confetti for interface/interaction elements.
+- Python FastAPI dispatch microservice, HTTPX and Google OR-Tools for vehicle/machine scheduling. The service has a deterministic local fallback.
+- Vercel serverless API routes and PWA/service-worker support.
+
+**Build/quality**
+- TypeScript compiler, Oxlint, Node's built-in test runner and GitHub Actions.
+
+**Evidence:** the source repository is private, so an outside reader cannot check this entry.
+
+### 9. Infracis — [repository](https://github.com/kaustubhdua/infracis)
+
+**Active application:** Next.js 16, React 19, TypeScript, Tailwind CSS 3, Leaflet, react-markdown and remark-gfm. The current frontend API routes are the active API path.
+
+**Prepared but not connected backend:** a separate FastAPI service with HTTPX, Pydantic, Pydantic Settings, Redis and Uvicorn exists in backend; it is not the active frontend backend and has not been deployed.
+
+**External services / optional:** Nominatim, Overpass, Open-Meteo, NASA GIBS and optional server-side Groq interpretation. Vitest is used for tests.
+
+**Evidence:** [README implementation status and proposed-vs-active boundary](https://github.com/kaustubhdua/infracis), [package.json](https://github.com/kaustubhdua/infracis/blob/main/package.json), [backend requirements](https://github.com/kaustubhdua/infracis/blob/main/backend/requirements.txt).
+
+### 10. Akash Chalak — [repository](https://github.com/kaustubhdua/Akash-Chalak)
+
+**Core/runtime:** Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy, Psycopg, NumPy, scikit-learn/DBSCAN, xarray, netCDF4, Rasterio, GeoPandas, Earth Engine API and CDS API. The README documents a React + Leaflet map interface.
+
+**Optional/integration:** PostgreSQL/TimescaleDB persistence is optional. TensorFlow appears in backend requirements, but the README describes the active fallback as deterministic and the current hotspot path as scikit-learn DBSCAN; do not claim a trained TensorFlow model without implementation and test evidence.
+
+**Evidence:** [README](https://github.com/kaustubhdua/Akash-Chalak), [backend requirements](https://github.com/kaustubhdua/Akash-Chalak/blob/main/backend/requirements.txt).
+
+### 11. Adapt AI — [repository](https://github.com/kaustubhdua/adapt-ai)
+
+**Core/runtime:** Python, FastAPI, Uvicorn, Ollama Python client, psutil and GPUtil; nvidia-smi is used as a Linux NVIDIA telemetry fallback. The UI uses vanilla JavaScript, HTML/CSS, Tailwind via CDN and Chart.js.
+
+**Runtime boundary:** model inference is local through Ollama; model weights are downloaded separately. The project README credits the team and identifies the multi-contributor nature of the work.
+
+**Evidence:** [README stack and attribution](https://github.com/kaustubhdua/adapt-ai/blob/master/README.md), [requirements](https://github.com/kaustubhdua/adapt-ai/blob/master/requirements.txt).
+
+## Founder work
+
+### JIIT Toppers — [repository](https://github.com/Jiit-toppers/web)
+
+**Core/runtime:** Next.js 16, React 19, TypeScript, Prisma 6, PostgreSQL (Neon) with Row Level Security, Neon Auth, Zod 4, Three.js, Motion, PDF.js, lucide-react and WebLLM for an optional on-device model.
+
+**Companion apps:** a Chromium/Firefox browser add-on in plain JavaScript, and an Android app that opens the live site full screen (Trusted Web Activity).
+
+**Build/quality:** Node.js built-in test runner, Playwright, ESLint, TypeScript, Prisma schema validation, and GitHub Actions for CI, deploy checks and backup verification.
+
+**Boundary:** independent student project, not an official JIIT service. The source is public to read under a proprietary licence.
+
+**Evidence:** [README](https://github.com/Jiit-toppers/web/blob/main/README.md), [package.json](https://github.com/Jiit-toppers/web/blob/main/package.json), [schema](https://github.com/Jiit-toppers/web/blob/main/prisma/schema.prisma), [security posture](https://github.com/Jiit-toppers/web/blob/main/docs/security-posture.md).
+
+### AtithiWorks
+
+In development. The source is private, so no technology claims are made here.
 
 ## The portfolio application itself
 
@@ -114,6 +186,6 @@ The portfolio is a React 19 application with a custom Node/esbuild build pipelin
 
 ## Source verification record — 30 December 2026
 
-The six project entries were checked against default-branch code, manifests and READMEs. Main changes since November: RideForge moved from a C++ API to Supabase, SATARK Sentinel removed its Streamlit app and external telemetry adapter, and JIIT Toppers moved to its organisation repository. This is a dependency-and-source audit, not a claim that every optional integration is deployed or every declared dependency is exercised at runtime.
+The eleven project entries were checked against default-branch code, manifests and READMEs. Main changes since November: RideForge moved from a C++ API to Supabase, SATARK Sentinel removed its Streamlit app and external telemetry adapter, Infracis moved to Next.js 16 and React 19, and JIIT Toppers moved to its organisation repository. This is a dependency-and-source audit, not a claim that every optional integration is deployed or every declared dependency is exercised at runtime.
 
 A package in a manifest is not automatically a live integration: prepared backends, optional AI, external providers, local OS packages, demo/test-only tools and unverified deployment boundaries are called out where applicable.

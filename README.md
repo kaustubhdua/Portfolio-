@@ -8,7 +8,7 @@ A recruiter-facing portfolio presented as an interactive voxel world. The visual
 ## What the portfolio is designed to show
 
 - **A clear engineering identity:** full-stack product engineering, backend reliability and applied AI.
-- **Selected work, not a repository dump:** six case studies chosen for distinct engineering problems and evidence.
+- **Selected work, not a repository dump:** five case studies chosen for distinct engineering problems and evidence.
 - **Honest project status:** team contributions, prototypes, MVPs, synthetic data and unavailable demos are labelled clearly.
 - **Evidence over claims:** project source, architecture decisions, current limitations and upstream pull requests are linked.
 - **Two visual worlds:** a Nether/night environment and an Overworld/day environment, each with its own palette and atmosphere.
@@ -19,22 +19,25 @@ A recruiter-facing portfolio presented as an interactive voxel world. The visual
 
 ## Selected projects
 
-The site shows six selected projects:
+The site shows five selected projects:
 
 | Project | What it demonstrates | Current status |
 | --- | --- | --- |
-| [JIIT Toppers](https://github.com/Jiit-toppers/web) | Student workspace with database-enforced privacy, a study vault, a browser add-on and an Android app | Live; independent student project, not an official JIIT service |
 | [RideForge](https://github.com/kaustubhdua/Smart_bike_taxi_platform) | Transactional PostgreSQL bookings, expiring driver offers and role-based workspaces on Supabase | Deployed portfolio MVP; no real rides |
 | [BharatSim](https://github.com/kaustubhdua/Bharat-Sim) | Android failure discovery, worker leases and evidence reports | Controlled beta; public APK runs are disabled |
 | [SATARK Sentinel](https://github.com/kaustubhdua/Satark) | In-browser scam and file checks, evidence cases and a signed Linux sensor | Security prototype; not antivirus |
-| [JIIT Youth Club 128](https://github.com/kaustubhdua/JYC-Website2) | Official campus website built with React, WebGL and Supabase | Co-created; closed to outside contributions |
+| [GenomeGuard](https://github.com/kaustubhdua/GenomeGuard) | Genomic-data governance that stops harmless-looking queries combining to identify someone | Research prototype on synthetic data; not for clinical use |
 | [Saathi](https://github.com/kaustubhdua/Saathi) | Hindi/Hinglish assistance, deterministic intent routing, source provenance and consent-aware escalation | MVP; provider and persistence release gates remain |
+
+**Founder work:** [JIIT Toppers](https://github.com/Jiit-toppers) (founder and website builder of a student developer organisation) and AtithiWorks (in development; source private) appear in the About section, not as projects.
+
+**More builds:** [Smart Waste](https://github.com/kaustubhdua/smart_waste_project), [PatchPilot](https://github.com/kaustubhdua/PatchPilot), NIRDHOOM (source private), [Infracis](https://github.com/kaustubhdua/infracis), [Akash Chalak](https://github.com/kaustubhdua/Akash-Chalak) and [Adapt AI](https://github.com/kaustubhdua/adapt-ai) also have case studies.
 
 Every case study separates the problem, contribution, implementation choices, evidence and current boundaries. A project is not described as production-ready simply because its code or a preview exists.
 
 **New: [Research-backed project guide](docs/PROJECT_RESEARCH_AND_SHOWCASE.md)** — deeper project-by-project breakdowns, architecture differentiators, evidence links, maturity boundaries and recruiter-facing display guidance.
 
-**[Complete project technology audit](docs/PROJECT_TECHNOLOGY_AUDIT.md)** — source-backed stacks for the six selected projects, plus this portfolio application. Runtime dependencies, build/test tooling, optional integrations and external providers are separated so the technology claims stay accurate.
+**[Complete project technology audit](docs/PROJECT_TECHNOLOGY_AUDIT.md)** — source-backed stacks for the five selected projects and the More builds list, plus this portfolio application. Runtime dependencies, build/test tooling, optional integrations and external providers are separated so the technology claims stay accurate.
 
 ## Profile and engineering evidence
 

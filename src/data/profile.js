@@ -24,6 +24,26 @@ export const profile = {
     'I like turning messy workflows into dependable tools: clear APIs, careful data handling, usable interfaces and tests that cover failure paths.',
   ],
   motto: 'Build thoughtfully. Verify everything.',
+  /** What the owner founded or is building, as stated by the owner. AtithiWorks source is private, so it has no link. */
+  ventures: [
+    {
+      org: 'JIIT Toppers',
+      full: 'Student developer organisation',
+      role: 'Founder and website builder',
+      note: 'A student-run organisation with public repositories. I lead its live website and Android app for JIIT students, with three student contributors. Independent; not an official JIIT service.',
+      links: [
+        { label: 'Live site', url: 'https://jiit-toppers.vercel.app' },
+        { label: 'GitHub', url: 'https://github.com/Jiit-toppers' },
+      ],
+    },
+    {
+      org: 'AtithiWorks',
+      full: 'Technology for food businesses',
+      role: 'Building now · early prototypes',
+      note: 'Websites and everyday tools for Indian restaurants and sweet shops. The current prototypes use sample businesses and sample data.',
+      links: [],
+    },
+  ],
   /** Selected campus leadership roles most relevant to software engineering and open source. */
   roles: [
     {

@@ -23,7 +23,7 @@ const coreSkills = skillGroups.flatMap((group) => group.items);
 if (coreSkills.length !== 15) fail(`Expected 15 curated core skills, found ${coreSkills.length}`);
 if (new Set(coreSkills.map((skill) => skill.id)).size !== coreSkills.length) fail('Skill inventory contains duplicate IDs');
 const featuredProjects = projects.filter((project) => project.flagship);
-if (featuredProjects.length !== 6) fail(`Expected six selected case studies, found ${featuredProjects.length}`);
+if (featuredProjects.length !== 5) fail(`Expected five selected case studies, found ${featuredProjects.length}`);
 // Repositories that signed-out visitors cannot open: linking to them would send people to a 404.
 const privateRepositories = /github\.com\/kaustubhdua\/(?:nihdhoom|JYC-Website)(?![\w-])/;
 const linkedData = JSON.stringify([projects, skillGroups, profile]);
@@ -42,17 +42,17 @@ if (!existsSync(technologyAuditPath)) fail('The complete project technology audi
 else {
   const technologyAudit = readFileSync(technologyAuditPath, 'utf8');
   const auditedProjects = [...technologyAudit.matchAll(/^### (?:[0-9]+)\./gm)].length;
-  if (auditedProjects !== 6) fail(`Expected a six-project technology audit, found ${auditedProjects}`);
+  if (auditedProjects !== 11) fail(`Expected an eleven-project technology audit, found ${auditedProjects}`);
   if (!technologyAudit.includes('## The portfolio application itself')) fail('Technology audit is missing the portfolio application inventory');
   if (!technologyAudit.includes('## Source verification record')) fail('Technology audit is missing its source verification record');
 }
-const excludedProjectNames = ['AkashChalak', 'Adapt AI', 'GenomeGuard', 'JYC Website', 'GitGlobe'];
+const excludedProjectNames = ['Akash Chalak', 'AkashChalak', 'Adapt AI', 'JYC Website', 'GitGlobe'];
 for (const message of [...tips, ...splashes]) {
   for (const name of excludedProjectNames) {
     if (message.toLowerCase().includes(name.toLowerCase())) fail(`Immersive copy exposes an unselected project: ${name}`);
   }
 }
-for (const unusedArt of ['img/projects/adaptai.png', 'img/projects/day/adaptai.png', 'img/projects/jyc.png', 'img/projects/day/jyc.png']) {
+for (const unusedArt of ['img/projects/adaptai.png', 'img/projects/day/adaptai.png', 'img/projects/jyc.png', 'img/projects/day/jyc.png', 'img/projects/jyc.svg', 'img/projects/toppers.svg']) {
   if (existsSync(path.join(dist, unusedArt))) fail(`Unselected project artwork still ships: ${unusedArt}`);
 }
 
