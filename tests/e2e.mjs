@@ -100,9 +100,9 @@ async function open({ threed = false, ...opts } = {}) {
   await page.waitForTimeout(300);
   ok(`${featuredCount} curated featured projects shown without empty placeholder cards`, (await page.locator('#forge .card').count()) === featuredCount && (await page.locator('#forge .card-soon').count()) === 0);
   ok('selected project cards avoid generic flagship badges', (await page.locator('#forge .flagship-tag').count()) === 0);
-  const unselectedNames = ['Akash Chalak', 'AkashChalak', 'Adapt AI', 'JIIT Toppers', 'JIIT Youth Club 128', 'JYC Website', 'GitGlobe', 'NIRDHOOM', 'PatchPilot', 'Smart Waste'];
-  const featuredNames = ['GenomeGuard', 'RideForge', 'BharatSim', 'SATARK Sentinel', 'Saathi'];
-  ok('loading tips reinforce the five selected flagship projects', featuredNames.every((name) => tips.some((tip) => tip.toLowerCase().includes(name.toLowerCase()))) && [...tips, ...splashes].every((message) => unselectedNames.every((name) => !message.toLowerCase().includes(name.toLowerCase()))));
+  const unselectedNames = ['Akash Chalak', 'AkashChalak', 'Adapt AI', 'JIIT Toppers', 'JIIT Youth Club 128', 'JYC Website', 'GitGlobe', 'NIRDHOOM', 'PatchPilot'];
+  const featuredNames = ['GenomeGuard', 'RideForge', 'Smart Waste', 'BharatSim', 'SATARK Sentinel', 'Saathi'];
+  ok('loading tips reinforce the six selected flagship projects', featuredNames.every((name) => tips.some((tip) => tip.toLowerCase().includes(name.toLowerCase()))) && [...tips, ...splashes].every((message) => unselectedNames.every((name) => !message.toLowerCase().includes(name.toLowerCase()))));
   for (const [index, project] of featuredProjects.entries()) {
     const image = page.locator('#forge .card').nth(index).locator('.card-media img');
     await image.scrollIntoViewIfNeeded();
@@ -284,7 +284,7 @@ for (const [label, viewport] of [
   ok('the unfinished experience placeholder is gone', (await page.locator('.roles-soon').count()) === 0);
   ok('obsolete Saathi and JYC demo URLs are absent', (await page.locator('a[href*="saathi-two-pi"], a[href*="jyc-website-eight"]').count()) === 0);
   const moreBuildNames = await page.locator('.more-build h4').allTextContents();
-  ok('More builds lists the secondary projects, separate from the five selected cards', featuredCount === 5 && JSON.stringify(moreBuildNames) === JSON.stringify(['Smart Waste', 'PatchPilot', 'NIRDHOOM', 'Infracis', 'Akash Chalak', 'Adapt AI']) && (await page.locator('.more-build button').count()) === 6);
+  ok('More builds lists the secondary projects, separate from the six selected cards', featuredCount === 6 && JSON.stringify(moreBuildNames) === JSON.stringify(['PatchPilot', 'NIRDHOOM', 'Infracis', 'Akash Chalak', 'Adapt AI']) && (await page.locator('.more-build button').count()) === 5);
   const smartWasteProject = projects.find((project) => project.id === 'smartwaste');
   ok('Smart Waste is not advertised as an always-on demo', Boolean(smartWasteProject && !smartWasteProject.live && /no verified public demo/i.test(smartWasteProject.demoNote ?? '')));
   if (!profile.blogEnabled) {

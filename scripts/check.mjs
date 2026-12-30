@@ -23,7 +23,7 @@ const coreSkills = skillGroups.flatMap((group) => group.items);
 if (coreSkills.length !== 15) fail(`Expected 15 curated core skills, found ${coreSkills.length}`);
 if (new Set(coreSkills.map((skill) => skill.id)).size !== coreSkills.length) fail('Skill inventory contains duplicate IDs');
 const featuredProjects = projects.filter((project) => project.flagship);
-if (featuredProjects.length !== 5) fail(`Expected five selected case studies, found ${featuredProjects.length}`);
+if (featuredProjects.length !== 6) fail(`Expected six selected case studies, found ${featuredProjects.length}`);
 // Repositories that signed-out visitors cannot open: linking to them would send people to a 404.
 const privateRepositories = /github\.com\/kaustubhdua\/(?:nihdhoom|JYC-Website)(?![\w-])/;
 const linkedData = JSON.stringify([projects, skillGroups, profile]);

@@ -1,6 +1,6 @@
 # Project technology audit
 
-> Scope: the five selected projects, the six listed under More builds and founder work, shown on the GitHub profile and the portfolio, plus the portfolio application itself. This is a source-backed inventory, not a list of technologies inferred from project titles.
+> Scope: the six selected projects, the five listed under More builds and founder work, shown on the GitHub profile and the portfolio, plus the portfolio application itself. This is a source-backed inventory, not a list of technologies inferred from project titles.
 
 ## How to read this inventory
 
@@ -28,7 +28,22 @@
 
 **Evidence:** [README architecture and verification](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/README.md), [Supabase backend design](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/docs/SUPABASE_BACKEND.md), [migrations](https://github.com/kaustubhdua/Smart_bike_taxi_platform/tree/main/supabase/migrations), [web package.json](https://github.com/kaustubhdua/Smart_bike_taxi_platform/blob/main/web/package.json), [dispatch tests](https://github.com/kaustubhdua/Smart_bike_taxi_platform/tree/main/supabase/tests).
 
-### 2. BharatSim — [repository](https://github.com/kaustubhdua/Bharat-Sim)
+### 2. Smart Waste — [repository](https://github.com/kaustubhdua/smart_waste_project)
+
+**Core/runtime**
+- Python, FastAPI, Uvicorn, SQLAlchemy, Psycopg 3, Pydantic Settings, HTTPX and python-multipart.
+- PostgreSQL/PostGIS, Alembic migrations and Google OR-Tools for capacity-constrained route optimisation; OSRM is the road-distance/geometry provider.
+- pandas, NumPy, scikit-learn, Random Forest and joblib for time-aware feature preparation and the optional fill-level forecast.
+- Streamlit, Folium and streamlit-folium for the standalone data/operations demo; HTTPX, python-multipart and Pydantic Settings support the API configuration/request layer.
+- The operator/driver web views are plain HTML/CSS/JavaScript with service-worker support, not a React application.
+- Docker Compose for local full-stack orchestration.
+
+**Build/quality**
+- pytest, Playwright browser tests, GitHub Actions and CodeQL.
+
+**Evidence:** [README architecture](https://github.com/kaustubhdua/smart_waste_project), [backend requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/backend/requirements.txt), [Streamlit requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/requirements.txt), [web source directory](https://github.com/kaustubhdua/smart_waste_project/tree/main/web), [CI](https://github.com/kaustubhdua/smart_waste_project/tree/main/.github/workflows).
+
+### 3. BharatSim — [repository](https://github.com/kaustubhdua/Bharat-Sim)
 
 **Core/runtime:** Python, FastAPI, Uvicorn, Pydantic, python-multipart, Psycopg and PyJWT; React 19, TypeScript, Vite 8, React Router and lucide-react; PostgreSQL persistence and optional Supabase Auth integration.
 
@@ -40,7 +55,7 @@
 
 **Evidence:** [README and release boundary](https://github.com/kaustubhdua/Bharat-Sim), [pyproject.toml](https://github.com/kaustubhdua/Bharat-Sim/blob/main/pyproject.toml), [frontend package.json](https://github.com/kaustubhdua/Bharat-Sim/blob/main/frontend/package.json), [worker guide](https://github.com/kaustubhdua/Bharat-Sim/blob/main/worker/README.md).
 
-### 3. SATARK Sentinel — [repository](https://github.com/kaustubhdua/Satark)
+### 4. SATARK Sentinel — [repository](https://github.com/kaustubhdua/Satark)
 
 **Core/runtime:** Next.js 15, React 19, TypeScript, Tailwind CSS 4, PDF.js, jsQR, Tesseract.js and pdfmake for in-browser analysis; Python with FastAPI, Uvicorn, Pydantic, SQLAlchemy, Alembic, Psycopg 3, Argon2 and cryptography for the optional hosted API; PostgreSQL or SQLite.
 
@@ -52,7 +67,7 @@
 
 **Evidence:** [README and boundaries](https://github.com/kaustubhdua/Satark/blob/main/README.md), [API requirements](https://github.com/kaustubhdua/Satark/blob/main/firstlight-api-requirements.txt), [web package.json](https://github.com/kaustubhdua/Satark/blob/main/web/package.json), [Android project](https://github.com/kaustubhdua/Satark/tree/main/android), [local-AI requirements](https://github.com/kaustubhdua/Satark/blob/main/requirements-local-ai.txt).
 
-### 4. GenomeGuard — [repository](https://github.com/kaustubhdua/GenomeGuard)
+### 5. GenomeGuard — [repository](https://github.com/kaustubhdua/GenomeGuard)
 
 **Core/runtime:** Python, Starlette, Uvicorn, NumPy, cryptography, PyJWT and Psycopg 3; SQLite locally and PostgreSQL with Row Level Security for durable deployments; a plain JavaScript interface.
 
@@ -64,7 +79,7 @@
 
 **Evidence:** [README scope and limitations](https://github.com/kaustubhdua/GenomeGuard/blob/main/README.md), [pyproject.toml](https://github.com/kaustubhdua/GenomeGuard/blob/main/pyproject.toml), [comparative evaluation](https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-eval.md), [migrations](https://github.com/kaustubhdua/GenomeGuard/tree/main/backend/migrations).
 
-### 5. Saathi — [repository](https://github.com/kaustubhdua/Saathi)
+### 6. Saathi — [repository](https://github.com/kaustubhdua/Saathi)
 
 **Core/runtime**
 - Python 3.11, FastAPI, Starlette, Uvicorn, Pydantic Settings, HTTPX, python-dotenv, python-multipart, WebSockets and Vosk.
@@ -83,21 +98,6 @@
 **Evidence:** [README and implementation boundaries](https://github.com/kaustubhdua/Saathi), [backend requirements](https://github.com/kaustubhdua/Saathi/blob/main/backend/requirements.txt), [frontend package.json](https://github.com/kaustubhdua/Saathi/blob/main/frontend/package.json), [local AI Compose file](https://github.com/kaustubhdua/Saathi/blob/main/docker-compose.local-ai.yml), [Dockerfile with OCR/audio tools](https://github.com/kaustubhdua/Saathi/blob/main/Dockerfile).
 
 ## More builds
-
-### 6. Smart Waste — [repository](https://github.com/kaustubhdua/smart_waste_project)
-
-**Core/runtime**
-- Python, FastAPI, Uvicorn, SQLAlchemy, Psycopg 3, Pydantic Settings, HTTPX and python-multipart.
-- PostgreSQL/PostGIS, Alembic migrations and Google OR-Tools for capacity-constrained route optimisation; OSRM is the road-distance/geometry provider.
-- pandas, NumPy, scikit-learn, Random Forest and joblib for time-aware feature preparation and the optional fill-level forecast.
-- Streamlit, Folium and streamlit-folium for the standalone data/operations demo; HTTPX, python-multipart and Pydantic Settings support the API configuration/request layer.
-- The operator/driver web views are plain HTML/CSS/JavaScript with service-worker support, not a React application.
-- Docker Compose for local full-stack orchestration.
-
-**Build/quality**
-- pytest, Playwright browser tests, GitHub Actions and CodeQL.
-
-**Evidence:** [README architecture](https://github.com/kaustubhdua/smart_waste_project), [backend requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/backend/requirements.txt), [Streamlit requirements](https://github.com/kaustubhdua/smart_waste_project/blob/main/requirements.txt), [web source directory](https://github.com/kaustubhdua/smart_waste_project/tree/main/web), [CI](https://github.com/kaustubhdua/smart_waste_project/tree/main/.github/workflows).
 
 ### 7. PatchPilot — [repository](https://github.com/kaustubhdua/PatchPilot)
 

@@ -4,9 +4,9 @@ Last reviewed: 30 December 2026
 
 This index translates the public repository documentation into recruiter-facing project stories. It deliberately separates implemented behavior from prototypes, synthetic evaluation, external integrations and production claims. The linked repository README and release documents remain the source of truth; re-check them before quoting any metric or deployment status.
 
-## The five featured case studies
+## The six featured case studies
 
-The featured set covers five different engineering problems: a transactional booking backend, an Android testing platform, a security investigation tool, a privacy layer for genomic data and a local-first voice assistant. The profile repository features the same five.
+The featured set covers six different engineering problems: a transactional booking backend, a route-optimisation workflow, an Android testing platform, a security investigation tool, a privacy layer for genomic data and a local-first voice assistant. The profile repository features the same six.
 
 ### 1. GenomeGuard — cumulative disclosure control for genomic data
 **Core story:** individually safe answers can combine to identify one person; this system remembers past answers and refuses the one that would.
@@ -25,7 +25,15 @@ The featured set covers five different engineering problems: a transactional boo
 - **Status boundary:** deployed portfolio MVP with no real passengers, drivers or rides. Payments, real identity/vehicle checks and transport operations are outside current scope.
 - **Best recruiter angle:** transactional workflows, concurrency in PostgreSQL, access control, and a documented migration from a C++ service.
 
-### 3. BharatSim — Android resilience testing
+### 3. Smart Waste — collection priorities and route planning
+**Core story:** sensor readings become priorities, approved jobs, routes that fit each truck and driver-confirmed work.
+
+- **Engineering:** FastAPI, PostgreSQL/PostGIS, SQLAlchemy/Alembic, per-device telemetry with freshness and idempotency checks, OSRM road distances, OR-Tools capacity-constrained routing, transactional dispatch and an optional Random Forest forecast.
+- **Evidence:** [repository](https://github.com/kaustubhdua/smart_waste_project) · [release checklist](https://github.com/kaustubhdua/smart_waste_project/blob/main/docs/RELEASE_CHECKLIST.md) · [threat model](https://github.com/kaustubhdua/smart_waste_project/blob/main/docs/SECURITY_THREAT_MODEL.md)
+- **Status boundary:** engineering prototype on synthetic data. No sensor calibration, municipal pilot or measured savings.
+- **Best recruiter angle:** backend, geospatial data, optimisation and practical machine learning in one workflow.
+
+### 4. BharatSim — Android resilience testing
 **Core story:** a test orchestration and evidence pipeline that distinguishes a proposed plan from an executed device test.
 
 - **Problem:** mobile teams need risk-focused test planning and trustworthy execution evidence under constrained Android device/network conditions.
@@ -34,7 +42,7 @@ The featured set covers five different engineering problems: a transactional boo
 - **Status boundary:** controlled-beta MVP. The one recorded discovery campaign (30 executions, 3 distinct failures) ran on a single Android 15 emulator against a deliberately fragile test app, so it is not a detection rate for real apps. Production APK execution remains gated on an independently verified isolated worker host; live Vercel database/storage round trips are not yet accepted.
 - **Best recruiter angle:** backend job orchestration, worker leases, Android tooling, test automation, artifact integrity and fail-closed production boundaries.
 
-### 4. SATARK Sentinel — private scam checks and incident cases
+### 5. SATARK Sentinel — private scam checks and incident cases
 **Core story:** analysis that runs in the browser, explains each signal and keeps evidence separate from interpretation.
 
 - **Problem:** people judge suspicious messages, links and files quickly, often by giving private content to another service; an unexplained score can encourage unsafe conclusions.
@@ -43,7 +51,7 @@ The featured set covers five different engineering problems: a transactional boo
 - **Status boundary:** triage aid, not antivirus, full EDR or certified forensics. Model scores come from public datasets and author-labelled scenarios, not field data.
 - **Best recruiter angle:** security-minded engineering, safe parsing of untrusted files, evidence integrity and human approval.
 
-### 5. Saathi — local-first Hindi/Hinglish voice assistance
+### 6. Saathi — local-first Hindi/Hinglish voice assistance
 **Core story:** a multilingual assistant architecture with deterministic control, source provenance and replaceable provider adapters.
 
 - **Problem:** people should be able to reach information through familiar language and voice without losing factual provenance or consent.
@@ -54,7 +62,6 @@ The featured set covers five different engineering problems: a transactional boo
 
 ## More builds
 
-- **Smart Waste:** telemetry, prioritisation, capacity-aware routes and dispatch. Engineering prototype on synthetic data; no municipal pilot or measured savings. [Repository](https://github.com/kaustubhdua/smart_waste_project)
 - **PatchPilot:** explainable triage of pull-request diffs without running submitted code. Early MVP; precision and recall are not established. [Repository](https://github.com/kaustubhdua/PatchPilot)
 - **NIRDHOOM:** field-first crop-residue coordination. Multi-contributor prototype with seeded records, not field-pilot results. The source is private.
 - **Infracis:** sourced location research that shows its unknowns. MVP, not verified as production-ready; not a valuation or safety guarantee. [Repository](https://github.com/kaustubhdua/infracis)
@@ -83,17 +90,18 @@ Use these as starting points, not as claims to copy blindly. For team projects, 
 - **JIIT Toppers:** Own and lead a live Next.js/PostgreSQL student platform, adding database-enforced isolation between students, idempotent writes, a browser add-on and end-to-end privacy tests.
 - **RideForge:** Built a ride-booking backend on Supabase and PostgreSQL with transactional booking and durable, expiring driver offers; migrated it from an earlier C++17 service and tested accept/decline races at the database level.
 - **GenomeGuard:** Designed and built cumulative disclosure control for genomic queries in Python and PostgreSQL, and measured it against scripted differencing and collusion attacks on a 600-donor synthetic cohort.
+- **Smart Waste:** Built a FastAPI and PostgreSQL/PostGIS operations backend that turns bin telemetry into approved jobs and capacity-aware routes with OR-Tools; synthetic data, no field pilot.
 - **BharatSim:** Engineered a FastAPI-based Android test-orchestration workflow with APK integrity checks, concurrency-safe single-slot worker leases and ADB/Appium fixture execution; correlated logcat and worker evidence while keeping production APK execution fail-closed pending isolated infrastructure.
 - **SATARK Sentinel:** Developed a browser-based scam and file checker with explainable signals, safe parsing of malicious model files, SHA-256 evidence cases, a signed Linux sensor and an offline Android scanner.
 - **Saathi:** Co-developed a local-first Hindi/Hinglish assistant using deterministic intent routing, source-stamped tools and local speech/OCR components; maintained explicit consent and provider-readiness boundaries.
 
 ## Complete technology inventory
 
-The five featured case studies above show their full direct stack in the portfolio UI. The profile README features the same five. See the [source-backed technology audit](PROJECT_TECHNOLOGY_AUDIT.md). That ledger separates runtime dependencies, build/test tooling, optional integrations and external providers; it also covers JIIT Youth Club and the Portfolio application itself.
+The six featured case studies above show their full direct stack in the portfolio UI. The profile README features the same six. See the [source-backed technology audit](PROJECT_TECHNOLOGY_AUDIT.md). That ledger separates runtime dependencies, build/test tooling, optional integrations and external providers; it also covers JIIT Youth Club and the Portfolio application itself.
 
 ## Display guidance
 
-1. Lead with the five projects above; they demonstrate different engineering problems rather than five variants of the same app.
+1. Lead with the six projects above; they demonstrate different engineering problems rather than six variants of the same app.
 2. Use one shared stack taxonomy everywhere: **Languages**, **Frontend**, **Backend**, **Data & Systems**, and **Tools**. The project cards show three primary technologies; the full case study shows every evidenced technology grouped under these same labels.
 3. Keep the fifteen-item Technical Skills inventory curated. Project-only libraries and infrastructure belong in their case study, not in the recurring-core list.
 4. Each case-study preview should expose one differentiator and one maturity label before opening the full dialog.
