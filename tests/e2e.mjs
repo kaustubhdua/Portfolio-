@@ -286,7 +286,10 @@ for (const [label, viewport] of [
   const moreBuildNames = await page.locator('.more-build h4').allTextContents();
   ok('More builds lists the secondary projects, separate from the six selected cards', featuredCount === 6 && JSON.stringify(moreBuildNames) === JSON.stringify(['PatchPilot', 'NIRDHOOM', 'Infracis', 'Akash Chalak', 'Adapt AI']) && (await page.locator('.more-build button').count()) === 5);
   const smartWasteProject = projects.find((project) => project.id === 'smartwaste');
-  ok('Smart Waste is not advertised as an always-on demo', Boolean(smartWasteProject && !smartWasteProject.live && /no verified public demo/i.test(smartWasteProject.demoNote ?? '')));
+  ok('Smart Waste links its Streamlit demo and says the data is synthetic', Boolean(smartWasteProject
+    && smartWasteProject.live === 'https://smartwasteproject-glmvz89ttkxfktcssfdfuc.streamlit.app/'
+    && !smartWasteProject.demoNote
+    && smartWasteProject.evidence.some((item) => item.url === smartWasteProject.live && /synthetic data, sleeps when idle/i.test(item.label))));
   if (!profile.blogEnabled) {
     ok('blog is not linked while it is coming soon', (await page.locator('a[href="blog/"]').count()) === 0);
     ok('contact shows "Blog: coming soon"', (await page.locator('.btn-soon', { hasText: 'coming soon' }).count()) === 1);

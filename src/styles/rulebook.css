@@ -80,7 +80,7 @@
   right: 1.1rem;
   bottom: 0.7rem;
   margin: 0;
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   color: #8a6b3a;
 }
 
@@ -107,7 +107,7 @@
 }
 
 .book-cover small {
-  font-size: 0.55rem;
+  font-size: 0.63rem;
   color: #d8b878;
 }
 
@@ -160,7 +160,7 @@
 
 .book-nav .btn {
   padding: 0.6rem 1rem;
-  font-size: 0.7rem;
+  font-size: 0.78rem;
   color: #f6e9c8;
   background: #4a2f14;
   border: 3px solid #1c1008;
