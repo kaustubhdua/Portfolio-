@@ -13,6 +13,7 @@ const facts = [
 
 export default function Profile() {
   const selectedContributions = profile.openSource.slice(0, 3);
+  const otherContributions = profile.openSource.filter((item) => item.project);
 
   return (
     <Section id="profile" {...meta} title="About" lead="Software engineering student at JIIT Noida, building full-stack products and applied-AI systems.">
@@ -51,7 +52,22 @@ export default function Profile() {
             ))}
             <blockquote className="motto pixel">{profile.motto}</blockquote>
           </Reveal>
-          <Reveal delay={110} className="panel roles">
+          <Reveal delay={95} className="panel roles ventures">
+            <h3 className="pixel">Founder & Builder</h3>
+            <ul>
+              {profile.ventures.map((v) => (
+                <li key={v.org}>
+                  <p className="role-org pixel">{v.org}</p>
+                  <p className="role-title">{v.role}</p>
+                  <p className="role-note">{v.note}</p>
+                  {v.links.map((l) => (
+                    <a key={l.url} className="btn btn-quiet btn-sm pixel" href={l.url} target="_blank" rel="noopener noreferrer" aria-label={`${v.org}: ${l.label} (opens in a new tab)`}>{l.label}</a>
+                  ))}
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          <Reveal delay={110} className="panel roles campus-roles">
             <h3 className="pixel">Campus & Community Roles</h3>
             <ul>
               {profile.roles.map((r) => (
@@ -74,9 +90,9 @@ export default function Profile() {
         <div className="open-source-heading">
           <div>
             <h3 className="pixel">Upstream Open Source</h3>
-            <p className="role-note">Six merged pull requests in Lemma Platform. Three representative changes are shown here; the full contribution history stays one click away.</p>
+            <p className="role-note">Six merged pull requests in Lemma Platform and one in Open Food Facts. Three representative changes are shown here; the rest stay one click away.</p>
           </div>
-          <span className="open-source-count pixel">06 MERGED</span>
+          <span className="open-source-count pixel">{String(profile.openSource.length).padStart(2, '0')} MERGED</span>
         </div>
         <ul>
           {selectedContributions.map((item) => (
@@ -89,8 +105,13 @@ export default function Profile() {
           ))}
         </ul>
         <a className="btn btn-secondary btn-sm pixel" href={profile.openSourceArchive} target="_blank" rel="noopener noreferrer">
-          View all merged PRs<span className="sr-only"> (opens in a new tab)</span>
+          All Lemma Platform PRs<span className="sr-only"> (opens in a new tab)</span>
         </a>
+        {otherContributions.map((item) => (
+          <a key={item.url} className="btn btn-quiet btn-sm pixel" href={item.url} target="_blank" rel="noopener noreferrer">
+            {item.project} PR<span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        ))}
       </Reveal>
     </Section>
   );

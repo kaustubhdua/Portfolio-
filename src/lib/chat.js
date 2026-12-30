@@ -35,7 +35,7 @@ function findSkill(query) {
 
 function projectLines(p) {
   const out = [[`${p.name}: ${p.tagline}.`], [p.summary], [`Stack: ${p.stack.join(', ')}.`], [`Status: ${p.status}`]];
-  const links = [link(p.repo, 'GitHub')];
+  const links = [p.repo ? link(p.repo, 'GitHub') : p.repoNote ?? 'Source is private'];
   if (p.live) links.push(' · ', link(p.live, 'Live demo'));
   out.push(links);
   return out;
@@ -49,12 +49,12 @@ const commands = {
   help: () => [
     ['/about  who I am'],
     ['/projects  featured builds'],
-    ['/project <name>  details, e.g. /project patchpilot'],
+    ['/project <name>  details, e.g. /project rideforge'],
     ['/skills  the inventory'],
     ['/skill <name>  where I used it, e.g. /skill docker'],
     ['/advancements  certificates, hackathons and milestones'],
-    ['/roles  clubs, teams and volunteering'],
-    ['/blog  writing (coming soon)'],
+    ['/roles  clubs and teams'],
+    [profile.blogEnabled ? '/blog  notes on what I build' : '/blog  writing (coming soon)'],
     ['/trophy  the gold trophy at the end of the road'],
     ['/contact  email and professional links'],
     ['/resume  resume availability'],
@@ -63,11 +63,11 @@ const commands = {
   about: () => [
     [`${profile.name}: ${profile.program} student at ${profile.institution}.`],
     [profile.about[1]],
-    ...[...profile.roles, ...profile.volunteering].map((r) => [`${r.org}: ${r.role}.`]),
+    ...profile.roles.map((r) => [`${r.org}: ${r.role}.`]),
     [`Looking for: ${profile.openTo}`],
     [`Motto: ${profile.motto}`],
   ],
-  roles: () => [...profile.roles, ...profile.volunteering].map((r) => [`${r.org} (${r.full}): ${r.role}. ${r.note}`]),
+  roles: () => [...profile.ventures, ...profile.roles].map((r) => [`${r.org} (${r.full}): ${r.role}. ${r.note}`]),
   trophy: () => [
     ['At the end of the road, in both the village and the Nether, a gold trophy stands on a pedestal.'],
     ['It has no name yet, on purpose. It will get one when I win a competition or hackathon.'],
@@ -120,7 +120,7 @@ export function reply(input) {
   if (skill) return { lines: skillLines(skill) };
   if (/(contact|email|mail|reach|hire|linkedin|github)/.test(words)) return { lines: commands.contact() };
   if (/(blog|write|writing|article|post)/.test(words)) return { lines: commands.blog() };
-  if (/(club|team|role|member|jyc|aiml|tronics|nss|volunteer)/.test(words)) return { lines: commands.roles() };
+  if (/(founder|founded|toppers|atithi|club|team|role|member|jyc|aiml|tronics|nss|volunteer)/.test(words)) return { lines: commands.roles() };
   if (/(project|built|build|work|portfolio)/.test(words)) return { lines: commands.projects() };
   if (/(skill|stack|tech|tool|language)/.test(words)) return { lines: commands.skills() };
   if (/(about|who|study|student|college|education|ecm|jiit)/.test(words)) return { lines: commands.about() };

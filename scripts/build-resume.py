@@ -23,22 +23,24 @@ kaustubhdua1991@gmail.com | github.com/kaustubhdua | linkedin.com/in/kaustubh-du
 Electronics &amp; Computer Engineering undergraduate building full-stack software and applied AI/data tools. Seeking software engineering internships across backend, full-stack and applied AI; focused on usable interfaces, clear system boundaries and reliable testing.<br/><br/>
 <font color="#8c1d28"><b>EDUCATION</b></font><br/>
 <b>Jaypee Institute of Information Technology, Noida</b> | B.Tech. Electronics &amp; Computer Engineering (ECM) | Expected 2029<br/><br/>
+<font color="#8c1d28"><b>FOUNDER WORK</b></font><br/>
+<b>JIIT Toppers</b> | Founder and website builder | Next.js, TypeScript, PostgreSQL, Prisma, Playwright<br/>
+- Lead a live student platform with database-enforced isolation between students, a browser add-on and an Android app; independent, not an official JIIT service.<br/>
+github.com/Jiit-toppers<br/><br/>
 <font color="#8c1d28"><b>SELECTED PROJECTS</b></font><br/>
-<b>NIRDHOOM</b> | Multi-contributor prototype | React, Supabase, PostgreSQL/PostGIS, OR-Tools<br/>
-- Contributed to a field-first workflow connecting farmer bookings, operator dispatch, evidence and residue-buyer pathways; hosted preview uses sample data.<br/>
-github.com/kaustubhdua/nihdhoom<br/>
+<b>RideForge</b> | Personal portfolio MVP | TypeScript, Supabase, PostgreSQL, React, C++17<br/>
+- Built transactional ride booking with expiring 45-second driver offers and tested accept/decline races at the database level; no real rides.<br/>
+github.com/kaustubhdua/Smart_bike_taxi_platform<br/>
 <b>Saathi</b> | Multi-contributor MVP | Next.js, FastAPI, Python<br/>
 - Hindi/Hinglish assistant with deterministic intent routing, source provenance, consent prompts and human escalation; includes a 120-case synthetic benchmark.<br/>
 github.com/kaustubhdua/Saathi<br/>
-<b>PatchPilot</b> | Personal early-stage project | Python, FastAPI, pytest, Docker<br/>
-- Analyses pull-request diffs as untrusted text and emits evidence-backed risk signals and test suggestions; never executes repository code.<br/>
-github.com/kaustubhdua/PatchPilot<br/>
-<b>JIIT Youth Club Website</b> | Multi-contributor campus website | React, Vite, Supabase, Playwright<br/>
-- Co-built and iterated the club website for 23+ societies, events, gallery, archive and recruitment; production deployment is not claimed as verified.<br/>
-github.com/kaustubhdua/JYC-Website2<br/><br/>
+<b>GenomeGuard</b> | Research prototype, synthetic data | Python, Starlette, PostgreSQL, NumPy<br/>
+- Built cumulative disclosure control for genomic queries; in a 600-donor synthetic evaluation it blocked patient-differencing attacks that a 15-minute monitor missed.<br/>
+github.com/kaustubhdua/GenomeGuard<br/><br/>
 <font color="#8c1d28"><b>OPEN-SOURCE CONTRIBUTIONS</b></font><br/>
 <b>Lemma Platform | 6 merged upstream PRs</b> - PostgreSQL 18 and Podman compatibility (#1156, #1155); GitHub webhook event identity/idempotency (#1136); bundle sidecar path containment (#1128); Python SDK auth-refresh errors (#1125); JSONC diagnostics (#1124).<br/>
-github.com/lemma-work/lemma-platform/pulls<br/><br/>
+github.com/lemma-work/lemma-platform/pulls<br/>
+<b>Open Food Facts | 1 merged upstream PR</b> - documentation guide links (#15989).<br/><br/>
 <font color="#8c1d28"><b>SKILLS</b></font><br/>
 <b>Languages:</b> Python, TypeScript, JavaScript, C++17, Java, SQL | <b>Frontend:</b> React, Next.js, Vite, Tailwind CSS, Three.js/WebGL<br/>
 <b>Backend &amp; Data:</b> FastAPI, PostgreSQL/PostGIS, Supabase, SQLAlchemy, OR-Tools, scikit-learn, PyTorch | <b>Engineering:</b> Git, GitHub Actions, pytest, Playwright, Docker, CodeQL<br/><br/>

@@ -9,6 +9,7 @@ const featuredProjects = projects
   .filter((project) => project.flagship)
   // Put projects with a public preview first; preserve the curated order within each group.
   .sort((a, b) => Number(Boolean(b.live)) - Number(Boolean(a.live)));
+const moreBuilds = projects.filter((project) => !project.flagship);
 const COUNT_WORDS = { 3: 'Three', 4: 'Four', 5: 'Five', 6: 'Six', 7: 'Seven', 8: 'Eight' };
 
 export function ProjectCard({ project, onOpen, delay }) {
@@ -75,6 +76,22 @@ export default function Forge({ onOpen }) {
           <ProjectCard key={p.id} project={p} onOpen={onOpen} delay={i * 70} />
         ))}
       </div>
+      {moreBuilds.length > 0 && (
+        <Reveal className="explored-more more-builds">
+          <h3 className="pixel">More builds</h3>
+          <ul>
+            {moreBuilds.map((project) => (
+              <li key={project.id} className="more-build">
+                <h4>{project.name}</h4>
+                <p>{project.tagline}</p>
+                <button type="button" className="btn btn-secondary btn-sm pixel" onClick={() => onOpen(project.id)} aria-label={`Case study: ${project.name}`}>
+                  Case study
+                </button>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      )}
       <Reveal className="explored-more">
         <p>Smaller experiments and work in progress live on GitHub. Only selected, evidence-backed case studies are shown here.</p>
         <a className="btn btn-secondary btn-sm pixel" href={profile.links.github + '?tab=repositories'} target="_blank" rel="noopener noreferrer">

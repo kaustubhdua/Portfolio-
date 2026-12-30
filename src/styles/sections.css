@@ -879,6 +879,7 @@
   opacity: 0.9;
 }
 .demo-soon { margin: 0 0 0 auto; align-self: center; font-size: 0.58rem; }
+.open-source-panel .btn + .btn { margin-left: 0.6rem; }
 [data-theme='overworld'] .roles-soon, [data-theme='overworld'] .demo-soon { color: #5a3a00; }
 
 
@@ -940,3 +941,12 @@
 .rail-stop.is-locked, .rail-stop.is-next { opacity: 0.85; }
 @keyframes rail-pulse { 50% { box-shadow: inset 3px 3px 0 rgba(255, 255, 255, 0.18), inset -3px -3px 0 rgba(0, 0, 0, 0.35), 0 0 12px var(--amber); } }
 @media (prefers-reduced-motion: reduce) { .rail-stop.is-active .rail-block { animation: none; } }
+
+/* Secondary case studies listed below the selected cards. */
+.more-builds h3 { margin: 0 0 0.9rem; font-size: 1rem; }
+.more-builds ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.more-build { display: flex; flex: 0 1 19rem; flex-direction: column; align-items: flex-start; gap: 0.45rem; padding: 1rem; text-align: left; background: var(--panel, var(--charcoal)); border: 2px solid var(--edge); }
+.more-build h4, .more-build p { margin: 0; }
+.more-build p { flex: 1; color: var(--muted); font-size: 0.95rem; }
+.ventures { margin-bottom: 1.25rem; }
+.ventures .btn { margin: 0.6rem 0.6rem 0 0; }

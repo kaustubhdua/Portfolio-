@@ -24,6 +24,26 @@ export const profile = {
     'I like turning messy workflows into dependable tools: clear APIs, careful data handling, usable interfaces and tests that cover failure paths.',
   ],
   motto: 'Build thoughtfully. Verify everything.',
+  /** What the owner founded or is building, as stated by the owner. AtithiWorks source is private, so it has no link. */
+  ventures: [
+    {
+      org: 'JIIT Toppers',
+      full: 'Student developer organisation',
+      role: 'Founder and website builder',
+      note: 'A student-run organisation with public repositories. I lead its live website and Android app for JIIT students, with three student contributors. Independent; not an official JIIT service.',
+      links: [
+        { label: 'Live site', url: 'https://jiit-toppers.vercel.app' },
+        { label: 'GitHub', url: 'https://github.com/Jiit-toppers' },
+      ],
+    },
+    {
+      org: 'AtithiWorks',
+      full: 'Technology for food businesses',
+      role: 'Building now · early prototypes',
+      note: 'Websites and everyday tools for Indian restaurants and sweet shops. The current prototypes use sample businesses and sample data.',
+      links: [],
+    },
+  ],
   /** Selected campus leadership roles most relevant to software engineering and open source. */
   roles: [
     {
@@ -48,6 +68,7 @@ export const profile = {
     { number: 1155, title: 'Podman function-sandbox tmpfs compatibility', note: 'Removed Docker-specific tmpfs ownership options rejected by Podman while preserving a writable private cache.', url: 'https://github.com/lemma-work/lemma-platform/pull/1155' },
     { number: 1125, title: 'Python SDK auth-refresh error handling', note: 'Handled malformed and non-object error payloads without leaking unhelpful exceptions.', url: 'https://github.com/lemma-work/lemma-platform/pull/1125' },
     { number: 1124, title: 'JSONC unterminated-comment diagnostics', note: 'Added location-aware parser errors and regression coverage for unterminated block comments.', url: 'https://github.com/lemma-work/lemma-platform/pull/1124' },
+    { number: 15989, project: 'Open Food Facts', title: 'Broken guide links fixed', note: 'Repaired guide links in the Open Food Facts server documentation.', url: 'https://github.com/openfoodfacts/openfoodfacts-server/pull/15989' },
   ],
   /**
    * Dated milestones for the Quest Log. Every entry comes from facts already published above or

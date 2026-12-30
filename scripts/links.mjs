@@ -20,6 +20,7 @@ for (const p of projects) {
 }
 for (const [k, v] of Object.entries(profile.links)) add(`profile ${k}`, v);
 add('upstream contribution archive', profile.openSourceArchive);
+for (const venture of profile.ventures ?? []) for (const item of venture.links) add(`venture ${venture.org}: ${item.label}`, item.url);
 for (const role of profile.roles ?? []) add(`role: ${role.org}`, role.url);
 for (const item of profile.openSource ?? []) add(`upstream PR #${item.number}`, item.url);
 for (const item of advancements) {
