@@ -24,6 +24,17 @@ Putting the two side by side is what makes a hotspot worth flagging: a pattern i
 
 The challenge pulled together three skills I enjoy using on real problems: **full-stack development** to make the result usable, **spatial algorithms** to reason about where things are, and **data processing** to turn live feeds into something a person can act on.
 
+## The same idea at Smart India Hackathon
+
+We also took the project, called **AkashChalak**, to the internal round of **Smart India Hackathon 2026** at JIIT Noida on 24 and 25 August. The working version does four things:
+
+- **Fills the gaps on the map.** Stations are far apart, so air quality between them is estimated from the nearest readings.
+- **Finds possible hotspots.** Nearby formaldehyde and fire signals are grouped into areas worth checking.
+- **Shows the wind.** Wind direction hints at where pollution may be drifting.
+- **Puts it on one map.** The interface uses React and Leaflet, with Python and FastAPI behind it.
+
+The values between stations are estimates. They are useful for deciding where to look, not for health advice. The [code is on GitHub](https://github.com/kaustubhdua/Akash-Chalak).
+
 ## An honest label
 
 This was a hackathon prototype, and the certificate is one of participation. I mention that because I like projects to say plainly what they are. I am grateful for the chance to point those skills at a real space-technology challenge.

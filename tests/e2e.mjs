@@ -280,7 +280,7 @@ for (const [label, viewport] of [
   await page.keyboard.press('Escape');
   await page.waitForTimeout(300);
   ok('Escape closes the rulebook', (await page.locator('dialog.rulebook[open]').count()) === 0);
-  ok('the Quest Log shows its checkpoints with cleared and open states', (await page.locator('.quest-log .rail-stop').count()) === 3 && (await page.locator('.quest-log .is-done').count()) >= 2 && (await page.locator('.quest-log .is-next').count()) === 1);
+  ok('the Quest Log shows its checkpoints with cleared and open states', (await page.locator('.quest-log .rail-stop').count()) === profile.questLog.length && (await page.locator('.quest-log .is-done').count()) >= 2 && (await page.locator('.quest-log .is-next').count()) === 1);
   ok('the unfinished experience placeholder is gone', (await page.locator('.roles-soon').count()) === 0);
   ok('obsolete Saathi and JYC demo URLs are absent', (await page.locator('a[href*="saathi-two-pi"], a[href*="jyc-website-eight"]').count()) === 0);
   const moreBuildNames = await page.locator('.more-build h4').allTextContents();

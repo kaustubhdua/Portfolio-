@@ -94,8 +94,7 @@ ${body}
       <p>
         <a href="${esc(profile.links.github)}" rel="noopener noreferrer">GitHub</a> ·
         <a href="${esc(profile.links.linkedin)}" rel="noopener noreferrer">LinkedIn</a> ·
-        <a href="mailto:${esc(profile.links.email)}">Email</a> ·
-        <a href="${esc(profile.links.whatsapp)}" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:${esc(profile.links.email)}">Email</a>
       </p>
     </footer>
   </body>
@@ -173,7 +172,7 @@ ${p.html}
           <img src="../../img/avatar-64.png" width="64" height="64" alt="" />
           <div>
             <p class="pixel">${esc(profile.name)}</p>
-            <p>${esc(profile.program)} student at JIIT Noida. Talk to me on <a href="${esc(profile.links.whatsapp)}" rel="noopener noreferrer">WhatsApp</a>, by <a href="mailto:${esc(profile.links.email)}">email</a> or on <a href="${esc(profile.links.linkedin)}" rel="noopener noreferrer">LinkedIn</a>.</p>
+            <p>${esc(profile.program)} student at JIIT Noida. Talk to me by <a href="mailto:${esc(profile.links.email)}">email</a> or on <a href="${esc(profile.links.linkedin)}" rel="noopener noreferrer">LinkedIn</a>.</p>
           </div>
         </aside>
       </article>

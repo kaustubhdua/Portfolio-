@@ -164,6 +164,11 @@ a:hover { text-decoration-thickness: 2px; }
 .prose ol { padding-left: 1.4rem; }
 .prose li { margin: 0.25rem 0; }
 .prose li::marker { color: var(--accent); }
+.table-wrap { overflow-x: auto; margin: 0 0 1.1rem; }
+.prose table { width: 100%; border-collapse: collapse; }
+.prose th,
+.prose td { padding: 0.5rem 0.7rem; border: 2px solid var(--edge); text-align: left; vertical-align: top; }
+.prose th { background: var(--panel-2); }
 .prose blockquote {
   padding: 0.3rem 1rem;
   color: var(--muted);

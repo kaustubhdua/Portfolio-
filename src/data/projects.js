@@ -150,7 +150,7 @@ projects.push(
     stage: 'Research prototype',
     name: 'GenomeGuard',
     tagline: 'Stops safe-looking genomic queries adding up to one person',
-    contribution: 'Personal research project. I wrote nearly all of the code; a small number of commits come from a collaborator.',
+    contribution: 'Personal research project. I wrote nearly all of the code; a small number of commits come from collaborators.',
     evidence: [
       { label: 'Project README and current scope', url: 'https://github.com/kaustubhdua/GenomeGuard/blob/main/README.md' },
       { label: 'Cumulative disclosure design', url: 'https://github.com/kaustubhdua/GenomeGuard/blob/main/docs/cumulative-disclosure.md' },
@@ -210,7 +210,7 @@ projects.push(
     stage: 'Controlled-beta MVP',
     name: 'BharatSim',
     tagline: 'Evidence-driven Android resilience testing',
-    contribution: 'Personal engineering project: the API, dashboard, worker protocol and discovery engine. Production APK execution is intentionally gated.',
+    contribution: 'My own project: I built the API, dashboard, worker protocol and discovery engine in this repository. I took it to hackFront India 2026 as part of a team of four. Production APK execution is intentionally gated.',
     evidence: [
       { label: 'Project README and current release status', url: 'https://github.com/kaustubhdua/Bharat-Sim/blob/main/README.md' },
       { label: 'Failure Discovery Engine', url: 'https://github.com/kaustubhdua/Bharat-Sim/blob/main/docs/DISCOVERY_ENGINE.md' },

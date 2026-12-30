@@ -11,14 +11,14 @@ export const profile = {
   kicker: 'ECM student · JIIT Noida',
   role: 'Software Engineering Student · Full-Stack & Applied AI',
   intro:
-    'I build full-stack software and applied-AI systems, with a focus on backend reliability, useful data workflows and interfaces people can actually use. I contribute to open-source infrastructure and care about clear system boundaries, honest product status and tests for failure paths.',
+    'I build full-stack software and applied-AI systems, with a focus on backend reliability, useful data workflows and interfaces people can actually use. I founded JIIT Toppers, a live website and Android app for students, and have seven merged pull requests in open-source projects. Open to paid summer 2027 internships.',
   stack: ['Python', 'TypeScript', 'React', 'FastAPI', 'PostgreSQL', 'OR-Tools'],
   program: 'Electronics & Computer Engineering (ECM)',
   institution: 'Jaypee Institute of Information Technology (JIIT), Noida',
   graduation: '2029',
   year: '2nd year of a 4-year course',
   /** What the owner is looking for. Chosen from the public profile: backend and full-stack work with AI and data. */
-  openTo: 'Software engineering internships in full-stack, backend and applied AI or data work.',
+  openTo: 'Paid software engineering internships for summer 2027, in full-stack, backend and applied AI.',
   about: [
     'I’m an Electronics & Computer Engineering student at JIIT Noida, focused on software engineering, full-stack product development and applied AI.',
     'I like turning messy workflows into dependable tools: clear APIs, careful data handling, usable interfaces and tests that cover failure paths.',
@@ -49,8 +49,8 @@ export const profile = {
     {
       org: 'Nexus Spring of Code (NSoC)',
       full: 'Open-source program',
-      role: 'Campus Ambassador · Winter Edition 2026 · 15–30 Oct',
-      note: 'Selected for the Outreach & Relations team of Nexus Spring of Code Winter Edition 2026. The offer letter lists a remote term from 15–30 October 2026; this entry does not imply an extension beyond that period.',
+      role: 'Campus Ambassador · Winter Edition 2026 · Oct 2026 – 15 Jan 2027',
+      note: 'Part of the Outreach & Relations team, encouraging more students to start contributing to open source.',
       url: 'https://www.nsoc.in/',
     },
     {
@@ -77,8 +77,10 @@ export const profile = {
    */
   questLog: [
     { id: 'jiit', when: '2025', start: '2025-08-01', end: '2025-08-01', title: 'Started at JIIT Noida', note: 'Began the Electronics & Computer Engineering course, Class of 2029.' },
-    { id: 'nsoc', when: '15–30 Oct 2026', start: '2026-10-15', end: '2026-10-30', title: 'NSoC Campus Ambassador', note: 'Outreach & Relations team, Nexus Spring of Code Winter Edition 2026.' },
-    { id: 'next', when: 'Next', start: null, end: null, title: 'Internship checkpoint', note: 'Open to full-stack, backend and applied AI or data internships.' },
+    { id: 'sih', when: '24–25 Aug 2026', start: '2026-08-24', end: '2026-08-25', title: 'Smart India Hackathon, internal round', note: 'Took part at JIIT Noida with AkashChalak, an air-quality mapping prototype.' },
+    { id: 'nsoc', when: 'Oct 2026 – 15 Jan 2027', start: '2026-10-15', end: '2027-01-15', title: 'NSoC Campus Ambassador', note: 'Outreach & Relations team, Nexus Spring of Code Winter Edition 2026.' },
+    { id: 'jai', when: '30–31 Oct 2026', start: '2026-10-30', end: '2026-10-31', title: 'JAI 2026, Jaypee Agentic AI Hackathon', note: 'Worked on CyberSentinel, a tool for studying network traffic records.' },
+    { id: 'next', when: 'Summer 2027', start: null, end: null, title: 'Internship checkpoint', note: 'Open to paid full-stack, backend and applied AI internships.' },
   ],
   openSourceArchive: 'https://github.com/lemma-work/lemma-platform/pulls?q=is%3Apr+is%3Amerged+author%3Akaustubhdua',
   links: {

@@ -118,7 +118,7 @@ import { MIN_SCALE, createQuality, startScale, stepQuality } from '../src/lib/vo
 // Quest Log: the state of each checkpoint follows the calendar and the open entry never claims a date.
 {
   const by = (id) => profile.questLog.find((q) => q.id === id);
-  ok('quest log: a finished entry is cleared', questState(by('nsoc'), new Date('2026-11-15T12:00:00+05:30')) === 'done');
+  ok('quest log: a finished entry is cleared', questState(by('nsoc'), new Date('2027-02-01T12:00:00+05:30')) === 'done');
   ok('quest log: an entry inside its dates is in progress', questState({ start: '2026-11-02', end: '2026-11-14' }, new Date('2026-11-10T12:00:00+05:30')) === 'active');
   ok('quest log: an entry before its start is locked', questState(by('nsoc'), new Date('2026-10-01T12:00:00+05:30')) === 'locked');
   ok('quest log: the open checkpoint has no dates', questState(by('next')) === 'next' && !by('next').start);

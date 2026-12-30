@@ -1,6 +1,6 @@
 /**
  * A small Markdown renderer for the blog, with no dependencies. It supports what a post needs:
- * headings, paragraphs, bullet and numbered lists, block quotes, fenced code, rules, links, images,
+ * headings, paragraphs, bullet and numbered lists, tables, block quotes, fenced code, rules, links, images,
  * bold, italic and inline code. All text is HTML-escaped, and link addresses are limited to
  * http(s), mailto, relative paths and #anchors, so a post can never inject script.
  */
@@ -53,6 +53,7 @@ export function render(markdown) {
   let para = [];
   let list = null; // { tag, items }
   let quote = [];
+  let table = [];
   let code = null; // { lang, lines }
 
   const flushPara = () => {
@@ -67,7 +68,18 @@ export function render(markdown) {
     if (quote.length) html.push(`<blockquote><p>${inline(quote.join(' '))}</p></blockquote>`);
     quote = [];
   };
+  const cells = (row) => row.trim().replace(/^\||\|$/g, '').split('|').map((c) => inline(c.trim()));
+  const flushTable = () => {
+    if (!table.length) return;
+    const [head, rule, ...rows] = table;
+    if (rule && /^\|[\s:|-]+\|$/.test(rule)) {
+      const tr = (row, tag) => `<tr>${cells(row).map((c) => `<${tag}>${c}</${tag}>`).join('')}</tr>`;
+      html.push(`<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead>${tr(head, 'th')}</thead><tbody>${rows.map((r) => tr(r, 'td')).join('')}</tbody></table></div>`);
+    } else html.push(`<p>${inline(table.join(' '))}</p>`);
+    table = [];
+  };
   const flushAll = () => {
+    flushTable();
     flushPara();
     flushList();
     flushQuote();
@@ -91,6 +103,14 @@ export function render(markdown) {
       flushAll();
       continue;
     }
+    if (/^\|.*\|\s*$/.test(line)) {
+      flushPara();
+      flushList();
+      flushQuote();
+      table.push(line.trim());
+      continue;
+    }
+    flushTable();
     const h = line.match(/^(#{1,4})\s+(.*)$/);
     if (h) {
       flushAll();
