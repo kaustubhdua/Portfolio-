@@ -48,6 +48,7 @@ export const profile = {
     { number: 1155, title: 'Podman function-sandbox tmpfs compatibility', note: 'Removed Docker-specific tmpfs ownership options rejected by Podman while preserving a writable private cache.', url: 'https://github.com/lemma-work/lemma-platform/pull/1155' },
     { number: 1125, title: 'Python SDK auth-refresh error handling', note: 'Handled malformed and non-object error payloads without leaking unhelpful exceptions.', url: 'https://github.com/lemma-work/lemma-platform/pull/1125' },
     { number: 1124, title: 'JSONC unterminated-comment diagnostics', note: 'Added location-aware parser errors and regression coverage for unterminated block comments.', url: 'https://github.com/lemma-work/lemma-platform/pull/1124' },
+    { number: 15989, project: 'Open Food Facts', title: 'Broken guide links fixed', note: 'Repaired guide links in the Open Food Facts server documentation.', url: 'https://github.com/openfoodfacts/openfoodfacts-server/pull/15989' },
   ],
   /**
    * Dated milestones for the Quest Log. Every entry comes from facts already published above or

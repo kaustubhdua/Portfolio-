@@ -98,12 +98,9 @@ await save('img/tex/obsidian.png', obsidian);
 
 console.log('Project thumbnails');
 const thumbs = [
-  { id: 'nirdhoom', biome: 'crimson', seed: 101, sprite: 'sprout' },
   { id: 'saathi', biome: 'crimson', seed: 207, sprite: 'speech' },
   { id: 'jyc', biome: 'crimson', seed: 313, sprite: 'banner' },
-  { id: 'smartwaste', biome: 'basalt', seed: 419, sprite: 'bin' },
   { id: 'adaptai', biome: 'wastes', seed: 523, sprite: 'chip' },
-  { id: 'patchpilot', biome: 'basalt', seed: 631, sprite: 'shield' },
 ];
 
 for (const t of thumbs) {

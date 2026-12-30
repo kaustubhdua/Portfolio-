@@ -879,6 +879,7 @@
   opacity: 0.9;
 }
 .demo-soon { margin: 0 0 0 auto; align-self: center; font-size: 0.58rem; }
+.open-source-panel .btn + .btn { margin-left: 0.6rem; }
 [data-theme='overworld'] .roles-soon, [data-theme='overworld'] .demo-soon { color: #5a3a00; }
 
 

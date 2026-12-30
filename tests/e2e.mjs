@@ -100,9 +100,9 @@ async function open({ threed = false, ...opts } = {}) {
   await page.waitForTimeout(300);
   ok(`${featuredCount} curated featured projects shown without empty placeholder cards`, (await page.locator('#forge .card').count()) === featuredCount && (await page.locator('#forge .card-soon').count()) === 0);
   ok('selected project cards avoid generic flagship badges', (await page.locator('#forge .flagship-tag').count()) === 0);
-  const unselectedNames = ['AkashChalak', 'Adapt AI', 'GenomeGuard', 'JYC Website', 'GitGlobe', 'JIIT Toppers', 'NIRDHOOM', 'PatchPilot', 'Smart Waste'];
-  const featuredNames = ['JIIT Youth Club 128', 'RideForge', 'BharatSim', 'SATARK Sentinel', 'Saathi'];
-  ok('loading tips reinforce the five selected flagship projects', featuredNames.every((name) => tips.some((tip) => tip.toLowerCase().includes(name.toLowerCase()))) && [...tips, ...splashes].every((message) => unselectedNames.every((name) => !message.toLowerCase().includes(name.toLowerCase()))));
+  const unselectedNames = ['AkashChalak', 'Adapt AI', 'GenomeGuard', 'JYC Website', 'GitGlobe', 'NIRDHOOM', 'PatchPilot', 'Smart Waste'];
+  const featuredNames = ['JIIT Toppers', 'JIIT Youth Club 128', 'RideForge', 'BharatSim', 'SATARK Sentinel', 'Saathi'];
+  ok('loading tips reinforce the six selected flagship projects', featuredNames.every((name) => tips.some((tip) => tip.toLowerCase().includes(name.toLowerCase()))) && [...tips, ...splashes].every((message) => unselectedNames.every((name) => !message.toLowerCase().includes(name.toLowerCase()))));
   for (const [index, project] of featuredProjects.entries()) {
     const image = page.locator('#forge .card').nth(index).locator('.card-media img');
     await image.scrollIntoViewIfNeeded();
@@ -263,8 +263,8 @@ for (const [label, viewport] of [
   ok('selected campus leadership roles are listed', (await page.locator('.roles:not(.experience) li').count()) === 2 && await page.locator('.roles').getByText('Campus Ambassador').count() === 1 && await page.locator('.roles').getByText('JIIT Youth Club').count() === 1);
   await page.locator('.open-source-panel').scrollIntoViewIfNeeded();
   await page.locator('.open-source-panel a[href*="lemma-work/lemma-platform/pull/"]').first().waitFor({ state: 'visible' });
-  ok('three representative upstream open-source contributions are shown', (await page.locator('.open-source-panel a[href*="lemma-work/lemma-platform/pull/"]').count()) === 3 && (await page.locator('.open-source-count').innerText()).includes('06'));
-  ok('all six merged upstream contributions remain one click away', (await page.locator('.open-source-panel a[href*="lemma-work/lemma-platform/pulls?q="]').count()) === 1);
+  ok('three representative upstream open-source contributions are shown', (await page.locator('.open-source-panel a[href*="lemma-work/lemma-platform/pull/"]').count()) === 3 && (await page.locator('.open-source-count').innerText()).includes('07'));
+  ok('all merged upstream contributions remain one click away', (await page.locator('.open-source-panel a[href*="lemma-work/lemma-platform/pulls?q="]').count()) === 1 && (await page.locator('.open-source-panel a[href*="openfoodfacts/openfoodfacts-server/pull/"]').count()) === 1);
   await page.locator('#advancements .adv-groups').scrollIntoViewIfNeeded();
   await page.locator('#advancements .adv-groups.unlocked').waitFor({ state: 'attached' });
   const highlightsText = await page.locator('#advancements').textContent();
@@ -282,8 +282,7 @@ for (const [label, viewport] of [
   ok('the Quest Log shows its checkpoints with cleared and open states', (await page.locator('.quest-log .rail-stop').count()) === 3 && (await page.locator('.quest-log .is-done').count()) >= 2 && (await page.locator('.quest-log .is-next').count()) === 1);
   ok('the unfinished experience placeholder is gone', (await page.locator('.roles-soon').count()) === 0);
   ok('obsolete Saathi and JYC demo URLs are absent', (await page.locator('a[href*="saathi-two-pi"], a[href*="jyc-website-eight"]').count()) === 0);
-  const smartWasteProject = projects.find((project) => project.id === 'smartwaste');
-  ok('Smart Waste is not advertised as an always-on demo', Boolean(smartWasteProject && !smartWasteProject.live && /no verified public demo/i.test(smartWasteProject.demoNote ?? '')));
+  ok('only the selected projects have case studies', projects.length === 6 && projects.every((project) => project.flagship));
   if (!profile.blogEnabled) {
     ok('blog is not linked while it is coming soon', (await page.locator('a[href="blog/"]').count()) === 0);
     ok('contact shows "Blog: coming soon"', (await page.locator('.btn-soon', { hasText: 'coming soon' }).count()) === 1);
@@ -451,7 +450,7 @@ for (const [label, viewport] of [
   ok('share page opens the matching case study', await page.evaluate(() => document.querySelector('dialog.dialog')?.open && /Saathi/.test(document.querySelector('dialog.dialog h2, dialog.dialog h3')?.textContent ?? '')));
   await page.keyboard.press('Escape');
   await page.waitForTimeout(400);
-  await page.evaluate(() => { location.hash = '#project/nirdhoom'; });
+  await page.evaluate(() => { location.hash = '#project/toppers'; });
   await page.waitForTimeout(900);
   ok('a #project link opens its case study on an already-open page', await page.evaluate(() => document.querySelector('dialog.dialog')?.open === true));
   await page.keyboard.press('Escape');

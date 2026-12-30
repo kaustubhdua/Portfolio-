@@ -66,7 +66,7 @@ export const overworldBiomes = [
 
 /** Short true facts shown on the title screen, like Minecraft's yellow splash text. */
 export const splashes = [
-  '6 upstream PRs merged!',
+  '7 upstream PRs merged!',
   'NSoC Campus Ambassador!',
   '120-case benchmark!',
   'No fake skill bars!',
@@ -77,18 +77,19 @@ export const splashes = [
   'Built at JIIT Noida!',
 ];
 
-/** Loading-screen tips draw only from the five selected case studies and this portfolio. */
+/** Loading-screen tips draw only from the six selected case studies and this portfolio. */
 export const tips = [
+  'JIIT Toppers lets the database itself refuse another student’s records.',
   'JIIT Youth Club 128 pairs rich interactions with accessible navigation.',
   'RideForge expires driver offers after 45 seconds.',
-  'BharatSim separates planned tests from executed device evidence.',
-  'SATARK Sentinel links investigation findings to preserved source evidence.',
+  'BharatSim replays failures to find the smallest way to cause them.',
+  'SATARK Sentinel checks links, messages and files inside your browser.',
   'Saathi tests Hindi and Hinglish intent routing on synthetic cases.',
   'Press Ctrl+K to open the keyboard command palette.',
   'Free roam hides the page and lets you explore the world.',
   'Every texture and sound here is generated in-house.',
   'Reduced motion skips the portal transition.',
   'The portfolio uses a custom WebGL 2 voxel renderer.',
-  'Six upstream Lemma Platform pull requests have merged.',
+  'Seven upstream pull requests have merged across two projects.',
   'The site remains readable without the 3D scene.',
 ];
