@@ -87,7 +87,7 @@ export const profile = {
     github: 'https://github.com/kaustubhdua',
     email: 'kaustubhdua1991@gmail.com',
     linkedin: 'https://www.linkedin.com/in/kaustubh-dua-2b5a76416',
-    resume: 'Kaustubh-Dua-Resume.pdf',
+    resume: '/Kaustubh-Dua-Resume.pdf',
   },
 };
 
