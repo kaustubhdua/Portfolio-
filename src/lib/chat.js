@@ -57,7 +57,7 @@ const commands = {
     [profile.blogEnabled ? '/blog  notes on what I build' : '/blog  writing (coming soon)'],
     ['/trophy  the gold trophy at the end of the road'],
     ['/contact  email and professional links'],
-    ['/resume  resume availability'],
+    ['/resume  one-page PDF'],
     ['/clear  empty the chat'],
   ],
   about: () => [
@@ -80,7 +80,7 @@ const commands = {
   ],
   skills: () => [...skillGroups.map((g) => [`${g.title}: ${g.items.map((i) => i.name).join(', ')}`]), ['Type /skill <name> to see where I used one.']],
   advancements: () => advancements.map((a) => [`${a.title}: ${a.text}`]),
-  resume: () => [['Resume: coming soon. I am preparing an updated, recruiter-ready version.']],
+  resume: () => [['One-page resume: ', link(profile.links.resume, 'open the PDF')]],
   contact: () => [
     [`Email: `, link(`mailto:${profile.links.email}`, profile.links.email)],
     ['GitHub: ', link(profile.links.github, 'github.com/kaustubhdua')],

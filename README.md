@@ -15,7 +15,7 @@ A recruiter-facing portfolio presented as an interactive voxel world. The visual
 - **Progressive 3D:** normal visits open directly on readable portfolio content; the immersive experience is optional.
 - **Accessible alternatives:** semantic content, keyboard navigation, reduced-motion support, quick view and a non-3D path.
 - **Responsive interaction:** desktop keyboard/pointer controls and touch-first mobile free-roam controls.
-- **Resume status:** resume actions consistently show a coming-soon notice; no downloadable resume is exposed.
+- **Resume status:** resume actions open the one-page PDF in `public/Kaustubh-Dua-Resume.pdf`.
 
 ## Selected projects
 

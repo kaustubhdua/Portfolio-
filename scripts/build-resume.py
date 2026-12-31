@@ -1,6 +1,7 @@
 """Build Kaustubh Dua's one-page, ATS-readable recruiter resume.
 
-This is the source of truth for public/Kaustubh-Dua-Resume.pdf.
+This builds an older layout. The published public/Kaustubh-Dua-Resume.pdf is a
+newer file supplied by the owner, so this script no longer writes over it.
 The resume distinguishes merged upstream contributions, team prototypes,
 job simulations, hackathon participation and unverified deployments.
 """
@@ -11,7 +12,7 @@ from reportlab.lib.units import mm
 from reportlab.platypus import SimpleDocTemplate, Paragraph
 import sys
 
-out = sys.argv[1] if len(sys.argv) > 1 else 'public/Kaustubh-Dua-Resume.pdf'
+out = sys.argv[1] if len(sys.argv) > 1 else 'resume-draft.pdf'
 style = ParagraphStyle(
     'resume', fontName='Helvetica', fontSize=7.5, leading=9.2,
     textColor=HexColor('#17151c'),

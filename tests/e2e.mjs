@@ -140,24 +140,19 @@ async function open({ threed = false, ...opts } = {}) {
   ok('inventory info panel updates', (await page.locator('.info-name').innerText()).toUpperCase() === 'FASTAPI');
 
   ok('email link present', (await page.locator('a[href^="mailto:"]').count()) >= 1);
-  const resumeTrigger = page.getByRole('button', { name: 'Resume — coming soon' });
-  await resumeTrigger.click();
-  ok('resume action opens a coming-soon dialog', await page.getByRole('dialog', { name: 'Resume coming soon' }).isVisible());
-  ok('resume action does not expose a PDF download', (await page.locator('a[download][href$=".pdf"]').count()) === 0);
-  ok('resume action is absent from direct PDF links', (await page.locator('a[href*="Kaustubh-Dua-Resume.pdf"]').count()) === 0);
+  const resumeLink = page.getByRole('link', { name: 'Resume, PDF (opens in a new tab)', exact: true });
+  const resumeUrl = new URL(await resumeLink.getAttribute('href'), page.url()).href;
+  const resumeFile = await page.request.get(resumeUrl);
+  ok('resume link serves a real PDF', resumeFile.ok() && (await resumeFile.body()).subarray(0, 5).toString() === '%PDF-');
   ok('personal WhatsApp contact route is not exposed', (await page.locator('a[href*="wa.me"]').count()) === 0);
-  await page.keyboard.press('Escape');
-  ok('resume notice closes with Escape and restores focus', !(await page.getByRole('dialog').count()) || !(await page.getByRole('dialog').isVisible()) && await resumeTrigger.evaluate((el) => document.activeElement === el));
 
   await page.locator('#contact').scrollIntoViewIfNeeded();
-  await page.getByRole('button', { name: 'Resume: coming soon' }).click();
-  ok('contact resume action opens the same coming-soon dialog', await page.getByRole('dialog', { name: 'Resume coming soon' }).isVisible());
-  await page.getByRole('button', { name: 'Got it' }).click();
+  ok('contact section links to the resume', (await page.locator('#contact a[href="Kaustubh-Dua-Resume.pdf"]').count()) === 1);
 
   await page.getByRole('button', { name: 'Open chat (shortcut: slash key)' }).click();
   await page.locator('#chat-input').fill('/resume');
   await page.locator('.chat-form button[type="submit"]').click();
-  ok('portfolio chat explains resume is coming soon', await page.locator('.chat-log').getByText(/Resume: coming soon/i).count() === 1);
+  ok('portfolio chat links to the resume', (await page.locator('.chat-log a[href="Kaustubh-Dua-Resume.pdf"]').count()) === 1);
   await page.locator('#chat-input').fill('/contact');
   await page.locator('.chat-form button[type="submit"]').click();
   ok('portfolio chat exposes email and professional links only', (await page.locator('.chat-log a[href*="wa.me"]').count()) === 0 && (await page.locator('.chat-log').getByText(/WhatsApp/i).count()) === 0);
@@ -165,9 +160,9 @@ async function open({ threed = false, ...opts } = {}) {
 
   await page.keyboard.press('Control+k');
   await page.getByRole('combobox', { name: 'Type a command or search' }).fill('resume');
-  await page.getByRole('option', { name: 'Resume — coming soon' }).click();
-  ok('command palette resume action opens the coming-soon dialog', await page.getByRole('dialog', { name: 'Resume coming soon' }).isVisible());
-  await page.getByRole('button', { name: 'Got it' }).click();
+  const [resumeTab] = await Promise.all([page.context().waitForEvent('page'), page.getByRole('option', { name: 'Resume (PDF)' }).click()]);
+  ok('command palette opens the resume in a new tab', Boolean(resumeTab));
+  await resumeTab.close();
 
   const sound = page.locator('.sound-toggle');
   ok('ambient sound is off by default', (await sound.getAttribute('aria-pressed')) === 'false');

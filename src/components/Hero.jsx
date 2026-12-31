@@ -43,9 +43,6 @@ const NAME_WORDS = profile.name.split(' ').map((word) => ({
 
 export default function Hero({ ready, onNavigate, theme = 'nether', quick = false, onQuick, canExplore = false, onExplore }) {
   const heroRef = useRef(null);
-  const resumeDialogRef = useRef(null);
-  const resumeTriggerRef = useRef(null);
-  const [resumeNoticeOpen, setResumeNoticeOpen] = useState(false);
   const reduced = useReducedMotion();
   const [splash] = useState(() => splashes[Math.floor(Math.random() * splashes.length)]);
   const biomes = theme === 'overworld' ? overworldBiomes : heroBiomes;
@@ -118,24 +115,6 @@ export default function Hero({ ready, onNavigate, theme = 'nether', quick = fals
       window.removeEventListener('scroll', kick);
     };
   }, [reduced]);
-
-  useEffect(() => {
-    const dialog = resumeDialogRef.current;
-    if (!dialog) return;
-    if (resumeNoticeOpen && !dialog.open) dialog.showModal();
-    if (!resumeNoticeOpen && dialog.open) dialog.close();
-  }, [resumeNoticeOpen]);
-
-  useEffect(() => {
-    const openNotice = () => setResumeNoticeOpen(true);
-    window.addEventListener('portfolio:resume-notice', openNotice);
-    return () => window.removeEventListener('portfolio:resume-notice', openNotice);
-  }, []);
-
-  const closeResumeNotice = () => {
-    setResumeNoticeOpen(false);
-    requestAnimationFrame(() => resumeTriggerRef.current?.focus());
-  };
 
   const creatureLayer = biome.creature === 'wisp' || biome.creature === 'glowfly' ? 'sky' : 'lava';
   const renderLayer = (l) => (
@@ -223,9 +202,9 @@ export default function Hero({ ready, onNavigate, theme = 'nether', quick = fals
             <a className="icon-btn" href={profile.links.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
               <FaGithub aria-hidden="true" />
             </a>
-            <button ref={resumeTriggerRef} type="button" className="icon-btn" aria-label="Resume — coming soon" aria-haspopup="dialog" onClick={() => setResumeNoticeOpen(true)}>
+            <a className="icon-btn" href={profile.links.resume} target="_blank" rel="noopener noreferrer" aria-label="Resume, PDF (opens in a new tab)">
               <FaFileArrowDown aria-hidden="true" />
-            </button>
+            </a>
             <button type="button" className="icon-btn" aria-label="How to explore (opens the rulebook)" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new window.CustomEvent('portfolio:rulebook'))}>
               <FaBookOpen aria-hidden="true" />
             </button>
@@ -238,19 +217,6 @@ export default function Hero({ ready, onNavigate, theme = 'nether', quick = fals
           </div>
         </div>
       </div>
-
-      <dialog
-        ref={resumeDialogRef}
-        className="resume-notice panel"
-        aria-labelledby="resume-notice-title"
-        onCancel={(event) => { event.preventDefault(); closeResumeNotice(); }}
-        onClick={(event) => { if (event.target === resumeDialogRef.current) closeResumeNotice(); }}
-      >
-        <p className="resume-notice-kicker pixel">Portfolio update</p>
-        <h2 id="resume-notice-title" className="pixel">Resume coming soon</h2>
-        <p>I’m preparing an updated, recruiter-ready resume. It will be available here soon.</p>
-        <button type="button" className="btn btn-primary pixel" onClick={closeResumeNotice}>Got it</button>
-      </dialog>
 
       <div className="biome-picker" role="group" aria-label="Choose a Nether biome for the background">
         <ul>
